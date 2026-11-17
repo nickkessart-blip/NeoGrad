@@ -1,0 +1,1891 @@
+{
+  "protocol": "Seeded real BattleScene, 20 ms steps. Camera synchronized. No forced victories, HP/damage/cooldown bonuses. Isolated sectors unlock prerequisites only. Simulation timings exclude menus, reading, load and rendering.",
+  "runs": [
+    {
+      "hero": "geralt",
+      "sector": "outskirts",
+      "policy": "expert",
+      "seed": 73,
+      "state": "victory",
+      "wave": 10,
+      "hp": 94,
+      "maxHp": 100,
+      "kills": 30,
+      "creds": 2547,
+      "cards": {
+        "crit_up": 2,
+        "def_up": 2,
+        "riposte": 1,
+        "renewal": 1,
+        "atk_up": 2,
+        "ember": 1,
+        "discharge": 1,
+        "overflow": 1,
+        "conduction": 1
+      },
+      "cardChoices": 12,
+      "parries": 26,
+      "interrupts": 6,
+      "damageTaken": 12,
+      "simSeconds": 101.16,
+      "waves": [
+        {
+          "wave": 1,
+          "ms": 6640,
+          "hp": 100
+        },
+        {
+          "wave": 2,
+          "ms": 9020,
+          "hp": 100
+        },
+        {
+          "wave": 3,
+          "ms": 2880,
+          "hp": 100
+        },
+        {
+          "wave": 4,
+          "ms": 12080,
+          "hp": 100
+        },
+        {
+          "wave": 5,
+          "ms": 6280,
+          "hp": 100
+        },
+        {
+          "wave": 6,
+          "ms": 7080,
+          "hp": 100
+        },
+        {
+          "wave": 7,
+          "ms": 9160,
+          "hp": 100
+        },
+        {
+          "wave": 8,
+          "ms": 4680,
+          "hp": 100
+        },
+        {
+          "wave": 9,
+          "ms": 8340,
+          "hp": 100
+        },
+        {
+          "wave": 10,
+          "ms": 35000,
+          "hp": 94
+        }
+      ],
+      "phase": "player_recovery",
+      "modal": "result",
+      "steps": 5070
+    },
+    {
+      "hero": "geralt",
+      "sector": "industrial",
+      "policy": "expert",
+      "seed": 73,
+      "state": "victory",
+      "wave": 10,
+      "hp": 100,
+      "maxHp": 100,
+      "kills": 30,
+      "creds": 4002,
+      "cards": {
+        "leech": 1,
+        "crit_up": 1,
+        "ember": 1,
+        "riposte": 1,
+        "overflow": 1,
+        "discharge": 1,
+        "conduction": 1,
+        "renewal": 1,
+        "atk_up": 1,
+        "def_up": 3
+      },
+      "cardChoices": 12,
+      "parries": 35,
+      "interrupts": 9,
+      "damageTaken": 35.76000000000005,
+      "simSeconds": 125.32,
+      "waves": [
+        {
+          "wave": 1,
+          "ms": 8680,
+          "hp": 100
+        },
+        {
+          "wave": 2,
+          "ms": 6900,
+          "hp": 100
+        },
+        {
+          "wave": 3,
+          "ms": 9980,
+          "hp": 100
+        },
+        {
+          "wave": 4,
+          "ms": 9460,
+          "hp": 100
+        },
+        {
+          "wave": 5,
+          "ms": 10040,
+          "hp": 100
+        },
+        {
+          "wave": 6,
+          "ms": 5920,
+          "hp": 100
+        },
+        {
+          "wave": 7,
+          "ms": 12340,
+          "hp": 100
+        },
+        {
+          "wave": 8,
+          "ms": 4280,
+          "hp": 100
+        },
+        {
+          "wave": 9,
+          "ms": 11700,
+          "hp": 100
+        },
+        {
+          "wave": 10,
+          "ms": 46020,
+          "hp": 100
+        }
+      ],
+      "phase": "player_recovery",
+      "modal": "result",
+      "steps": 6275
+    },
+    {
+      "hero": "geralt",
+      "sector": "perimeter",
+      "policy": "expert",
+      "seed": 73,
+      "state": "victory",
+      "wave": 10,
+      "hp": 112.47999999999999,
+      "maxHp": 120,
+      "kills": 30,
+      "creds": 5644,
+      "cards": {
+        "leech": 2,
+        "hp_up": 1,
+        "riposte": 1,
+        "ember": 1,
+        "discharge": 1,
+        "atk_up": 3,
+        "renewal": 1,
+        "conduction": 1,
+        "overflow": 1
+      },
+      "cardChoices": 12,
+      "parries": 36,
+      "interrupts": 4,
+      "damageTaken": 25,
+      "simSeconds": 118.78,
+      "waves": [
+        {
+          "wave": 1,
+          "ms": 8680,
+          "hp": 100
+        },
+        {
+          "wave": 2,
+          "ms": 6900,
+          "hp": 120
+        },
+        {
+          "wave": 3,
+          "ms": 12920,
+          "hp": 120
+        },
+        {
+          "wave": 4,
+          "ms": 8360,
+          "hp": 120
+        },
+        {
+          "wave": 5,
+          "ms": 12120,
+          "hp": 120
+        },
+        {
+          "wave": 6,
+          "ms": 4680,
+          "hp": 120
+        },
+        {
+          "wave": 7,
+          "ms": 8320,
+          "hp": 120
+        },
+        {
+          "wave": 8,
+          "ms": 7220,
+          "hp": 120
+        },
+        {
+          "wave": 9,
+          "ms": 10240,
+          "hp": 118
+        },
+        {
+          "wave": 10,
+          "ms": 39340,
+          "hp": 112.47999999999999
+        }
+      ],
+      "phase": "player_recovery",
+      "modal": "result",
+      "steps": 5949
+    },
+    {
+      "hero": "geralt",
+      "sector": "server",
+      "policy": "expert",
+      "seed": 73,
+      "state": "victory",
+      "wave": 3,
+      "hp": 100,
+      "maxHp": 100,
+      "kills": 7,
+      "creds": 4657,
+      "cards": {
+        "leech": 1,
+        "def_up": 1,
+        "renewal": 1,
+        "discharge": 1,
+        "atk_up": 1,
+        "overflow": 1
+      },
+      "cardChoices": 6,
+      "parries": 24,
+      "interrupts": 3,
+      "damageTaken": 15,
+      "simSeconds": 65.82,
+      "waves": [
+        {
+          "wave": 1,
+          "ms": 13280,
+          "hp": 100
+        },
+        {
+          "wave": 2,
+          "ms": 6260,
+          "hp": 89.44
+        },
+        {
+          "wave": 3,
+          "ms": 46280,
+          "hp": 100
+        }
+      ],
+      "phase": "player_recovery",
+      "modal": "result",
+      "steps": 3294
+    },
+    {
+      "hero": "guts",
+      "sector": "outskirts",
+      "policy": "expert",
+      "seed": 73,
+      "state": "victory",
+      "wave": 10,
+      "hp": 155,
+      "maxHp": 160,
+      "kills": 30,
+      "creds": 2527,
+      "cards": {
+        "hp_up": 1,
+        "leech": 2,
+        "heat": 1,
+        "impact": 1,
+        "overflow": 1,
+        "riposte": 1,
+        "vent": 1,
+        "atk_up": 3,
+        "dragon": 1
+      },
+      "cardChoices": 12,
+      "parries": 22,
+      "interrupts": 3,
+      "damageTaken": 9,
+      "simSeconds": 95.64,
+      "waves": [
+        {
+          "wave": 1,
+          "ms": 5340,
+          "hp": 160
+        },
+        {
+          "wave": 2,
+          "ms": 7460,
+          "hp": 160
+        },
+        {
+          "wave": 3,
+          "ms": 6520,
+          "hp": 160
+        },
+        {
+          "wave": 4,
+          "ms": 11480,
+          "hp": 151.82000000000002
+        },
+        {
+          "wave": 5,
+          "ms": 10000,
+          "hp": 147.58000000000004
+        },
+        {
+          "wave": 6,
+          "ms": 4800,
+          "hp": 144.68000000000006
+        },
+        {
+          "wave": 7,
+          "ms": 9440,
+          "hp": 148.02000000000004
+        },
+        {
+          "wave": 8,
+          "ms": 8640,
+          "hp": 150.94000000000003
+        },
+        {
+          "wave": 9,
+          "ms": 9620,
+          "hp": 155
+        },
+        {
+          "wave": 10,
+          "ms": 22340,
+          "hp": 155
+        }
+      ],
+      "phase": "enemy_recovery",
+      "modal": "result",
+      "steps": 4792
+    },
+    {
+      "hero": "guts",
+      "sector": "industrial",
+      "policy": "expert",
+      "seed": 73,
+      "state": "victory",
+      "wave": 10,
+      "hp": 83.8,
+      "maxHp": 140,
+      "kills": 30,
+      "creds": 3901,
+      "cards": {
+        "crit_up": 1,
+        "def_up": 1,
+        "heat": 1,
+        "riposte": 1,
+        "impact": 1,
+        "atk_up": 3,
+        "vent": 1,
+        "dragon": 1,
+        "overflow": 1,
+        "charge": 1
+      },
+      "cardChoices": 12,
+      "parries": 25,
+      "interrupts": 5,
+      "damageTaken": 54,
+      "simSeconds": 98.36,
+      "waves": [
+        {
+          "wave": 1,
+          "ms": 6640,
+          "hp": 140
+        },
+        {
+          "wave": 2,
+          "ms": 10500,
+          "hp": 140
+        },
+        {
+          "wave": 3,
+          "ms": 8740,
+          "hp": 135
+        },
+        {
+          "wave": 4,
+          "ms": 10620,
+          "hp": 125
+        },
+        {
+          "wave": 5,
+          "ms": 4960,
+          "hp": 120
+        },
+        {
+          "wave": 6,
+          "ms": 7780,
+          "hp": 115
+        },
+        {
+          "wave": 7,
+          "ms": 7260,
+          "hp": 105
+        },
+        {
+          "wave": 8,
+          "ms": 10720,
+          "hp": 111.8
+        },
+        {
+          "wave": 9,
+          "ms": 8600,
+          "hp": 100.8
+        },
+        {
+          "wave": 10,
+          "ms": 22540,
+          "hp": 83.8
+        }
+      ],
+      "phase": "player_recovery",
+      "modal": "result",
+      "steps": 4927
+    },
+    {
+      "hero": "guts",
+      "sector": "perimeter",
+      "policy": "expert",
+      "seed": 73,
+      "state": "victory",
+      "wave": 10,
+      "hp": 129.28000000000003,
+      "maxHp": 140,
+      "kills": 30,
+      "creds": 5562,
+      "cards": {
+        "crit_up": 1,
+        "def_up": 1,
+        "heat": 1,
+        "impact": 1,
+        "overflow": 1,
+        "riposte": 1,
+        "dragon": 1,
+        "vent": 1,
+        "atk_up": 2,
+        "leech": 2
+      },
+      "cardChoices": 12,
+      "parries": 29,
+      "interrupts": 5,
+      "damageTaken": 16.099999999999994,
+      "simSeconds": 107.76,
+      "waves": [
+        {
+          "wave": 1,
+          "ms": 6640,
+          "hp": 140
+        },
+        {
+          "wave": 2,
+          "ms": 10500,
+          "hp": 140
+        },
+        {
+          "wave": 3,
+          "ms": 10060,
+          "hp": 135
+        },
+        {
+          "wave": 4,
+          "ms": 9080,
+          "hp": 130
+        },
+        {
+          "wave": 5,
+          "ms": 7940,
+          "hp": 120
+        },
+        {
+          "wave": 6,
+          "ms": 6560,
+          "hp": 115
+        },
+        {
+          "wave": 7,
+          "ms": 5780,
+          "hp": 124
+        },
+        {
+          "wave": 8,
+          "ms": 11040,
+          "hp": 131.74
+        },
+        {
+          "wave": 9,
+          "ms": 12000,
+          "hp": 135
+        },
+        {
+          "wave": 10,
+          "ms": 28160,
+          "hp": 129.28000000000003
+        }
+      ],
+      "phase": "player_recovery",
+      "modal": "result",
+      "steps": 5398
+    },
+    {
+      "hero": "guts",
+      "sector": "server",
+      "policy": "expert",
+      "seed": 73,
+      "state": "victory",
+      "wave": 3,
+      "hp": 108,
+      "maxHp": 140,
+      "kills": 7,
+      "creds": 4708,
+      "cards": {
+        "crit_up": 1,
+        "atk_up": 1,
+        "heat": 1,
+        "riposte": 1
+      },
+      "cardChoices": 4,
+      "parries": 14,
+      "interrupts": 2,
+      "damageTaken": 12,
+      "simSeconds": 42.2,
+      "waves": [
+        {
+          "wave": 1,
+          "ms": 8740,
+          "hp": 140
+        },
+        {
+          "wave": 2,
+          "ms": 12600,
+          "hp": 136
+        },
+        {
+          "wave": 3,
+          "ms": 20860,
+          "hp": 108
+        }
+      ],
+      "phase": "player_recovery",
+      "modal": "result",
+      "steps": 2112
+    },
+    {
+      "hero": "ezio",
+      "sector": "outskirts",
+      "policy": "expert",
+      "seed": 73,
+      "state": "victory",
+      "wave": 10,
+      "hp": 90,
+      "maxHp": 90,
+      "kills": 30,
+      "creds": 2532,
+      "cards": {
+        "crit_up": 2,
+        "overflow": 1,
+        "riposte": 1,
+        "atk_up": 3,
+        "poison": 1,
+        "rhythm": 1,
+        "ghost": 1,
+        "marks": 1,
+        "charge": 1
+      },
+      "cardChoices": 12,
+      "parries": 23,
+      "interrupts": 1,
+      "damageTaken": 0,
+      "simSeconds": 87.9,
+      "waves": [
+        {
+          "wave": 1,
+          "ms": 7880,
+          "hp": 90
+        },
+        {
+          "wave": 2,
+          "ms": 7720,
+          "hp": 90
+        },
+        {
+          "wave": 3,
+          "ms": 4800,
+          "hp": 90
+        },
+        {
+          "wave": 4,
+          "ms": 12720,
+          "hp": 90
+        },
+        {
+          "wave": 5,
+          "ms": 6780,
+          "hp": 90
+        },
+        {
+          "wave": 6,
+          "ms": 5840,
+          "hp": 90
+        },
+        {
+          "wave": 7,
+          "ms": 8140,
+          "hp": 90
+        },
+        {
+          "wave": 8,
+          "ms": 7780,
+          "hp": 90
+        },
+        {
+          "wave": 9,
+          "ms": 8240,
+          "hp": 90
+        },
+        {
+          "wave": 10,
+          "ms": 18000,
+          "hp": 90
+        }
+      ],
+      "phase": "player_recovery",
+      "modal": "result",
+      "steps": 4402
+    },
+    {
+      "hero": "ezio",
+      "sector": "industrial",
+      "policy": "expert",
+      "seed": 73,
+      "state": "victory",
+      "wave": 10,
+      "hp": 83.74000000000001,
+      "maxHp": 90,
+      "kills": 30,
+      "creds": 3937,
+      "cards": {
+        "leech": 2,
+        "crit_up": 1,
+        "riposte": 1,
+        "marks": 1,
+        "poison": 1,
+        "atk_up": 3,
+        "ghost": 1,
+        "overflow": 1,
+        "rhythm": 1
+      },
+      "cardChoices": 12,
+      "parries": 28,
+      "interrupts": 1,
+      "damageTaken": 24.5,
+      "simSeconds": 113.56,
+      "waves": [
+        {
+          "wave": 1,
+          "ms": 7880,
+          "hp": 90
+        },
+        {
+          "wave": 2,
+          "ms": 8360,
+          "hp": 90
+        },
+        {
+          "wave": 3,
+          "ms": 10480,
+          "hp": 90
+        },
+        {
+          "wave": 4,
+          "ms": 10480,
+          "hp": 90
+        },
+        {
+          "wave": 5,
+          "ms": 9140,
+          "hp": 90
+        },
+        {
+          "wave": 6,
+          "ms": 6560,
+          "hp": 90
+        },
+        {
+          "wave": 7,
+          "ms": 6060,
+          "hp": 90
+        },
+        {
+          "wave": 8,
+          "ms": 13280,
+          "hp": 90
+        },
+        {
+          "wave": 9,
+          "ms": 12880,
+          "hp": 90
+        },
+        {
+          "wave": 10,
+          "ms": 28440,
+          "hp": 83.74000000000001
+        }
+      ],
+      "phase": "player_recovery",
+      "modal": "result",
+      "steps": 5688
+    },
+    {
+      "hero": "ezio",
+      "sector": "perimeter",
+      "policy": "expert",
+      "seed": 73,
+      "state": "victory",
+      "wave": 10,
+      "hp": 110,
+      "maxHp": 110,
+      "kills": 30,
+      "creds": 5604,
+      "cards": {
+        "leech": 2,
+        "marks": 1,
+        "riposte": 1,
+        "poison": 1,
+        "ghost": 1,
+        "overflow": 1,
+        "atk_up": 3,
+        "rhythm": 1,
+        "hp_up": 1
+      },
+      "cardChoices": 12,
+      "parries": 34,
+      "interrupts": 3,
+      "damageTaken": 0,
+      "simSeconds": 121.62,
+      "waves": [
+        {
+          "wave": 1,
+          "ms": 7880,
+          "hp": 90
+        },
+        {
+          "wave": 2,
+          "ms": 8240,
+          "hp": 90
+        },
+        {
+          "wave": 3,
+          "ms": 15540,
+          "hp": 90
+        },
+        {
+          "wave": 4,
+          "ms": 13060,
+          "hp": 90
+        },
+        {
+          "wave": 5,
+          "ms": 11640,
+          "hp": 90
+        },
+        {
+          "wave": 6,
+          "ms": 7860,
+          "hp": 90
+        },
+        {
+          "wave": 7,
+          "ms": 7080,
+          "hp": 90
+        },
+        {
+          "wave": 8,
+          "ms": 11820,
+          "hp": 110
+        },
+        {
+          "wave": 9,
+          "ms": 9180,
+          "hp": 110
+        },
+        {
+          "wave": 10,
+          "ms": 29320,
+          "hp": 110
+        }
+      ],
+      "phase": "player_recovery",
+      "modal": "result",
+      "steps": 6089
+    },
+    {
+      "hero": "ezio",
+      "sector": "server",
+      "policy": "expert",
+      "seed": 73,
+      "state": "victory",
+      "wave": 3,
+      "hp": 90,
+      "maxHp": 90,
+      "kills": 7,
+      "creds": 4729,
+      "cards": {
+        "atk_up": 1,
+        "crit_up": 1,
+        "rhythm": 1,
+        "marks": 1
+      },
+      "cardChoices": 4,
+      "parries": 16,
+      "interrupts": 2,
+      "damageTaken": 0,
+      "simSeconds": 51.02,
+      "waves": [
+        {
+          "wave": 1,
+          "ms": 14500,
+          "hp": 90
+        },
+        {
+          "wave": 2,
+          "ms": 8240,
+          "hp": 90
+        },
+        {
+          "wave": 3,
+          "ms": 28280,
+          "hp": 90
+        }
+      ],
+      "phase": "player_recovery",
+      "modal": "result",
+      "steps": 2553
+    },
+    {
+      "hero": "geralt",
+      "sector": "outskirts",
+      "policy": "noParry",
+      "seed": 19,
+      "state": "gameover",
+      "wave": 10,
+      "hp": 0,
+      "maxHp": 120,
+      "kills": 29,
+      "creds": 1602,
+      "cards": {
+        "atk_up": 2,
+        "renewal": 1,
+        "ember": 1,
+        "discharge": 1,
+        "riposte": 1,
+        "overflow": 1,
+        "conduction": 1,
+        "hp_up": 1
+      },
+      "cardChoices": 9,
+      "parries": 0,
+      "interrupts": 1,
+      "damageTaken": 300,
+      "simSeconds": 90.82,
+      "waves": [
+        {
+          "wave": 1,
+          "ms": 6260,
+          "hp": 100
+        },
+        {
+          "wave": 2,
+          "ms": 7540,
+          "hp": 88
+        },
+        {
+          "wave": 3,
+          "ms": 9640,
+          "hp": 100
+        },
+        {
+          "wave": 4,
+          "ms": 9100,
+          "hp": 92
+        },
+        {
+          "wave": 5,
+          "ms": 4440,
+          "hp": 83
+        },
+        {
+          "wave": 6,
+          "ms": 4880,
+          "hp": 83
+        },
+        {
+          "wave": 7,
+          "ms": 10960,
+          "hp": 74
+        },
+        {
+          "wave": 8,
+          "ms": 8100,
+          "hp": 86
+        },
+        {
+          "wave": 9,
+          "ms": 12240,
+          "hp": 107
+        },
+        {
+          "wave": 10,
+          "ms": 17660,
+          "hp": 0
+        }
+      ],
+      "phase": "enemy_recovery",
+      "modal": "result",
+      "steps": 4549
+    },
+    {
+      "hero": "geralt",
+      "sector": "outskirts",
+      "policy": "imprecise",
+      "seed": 19,
+      "state": "gameover",
+      "wave": 10,
+      "hp": 0,
+      "maxHp": 100,
+      "kills": 29,
+      "creds": 1587,
+      "cards": {
+        "atk_up": 3,
+        "riposte": 1,
+        "renewal": 1,
+        "overflow": 1,
+        "ember": 1,
+        "conduction": 1,
+        "discharge": 1,
+        "def_up": 1,
+        "leech": 1
+      },
+      "cardChoices": 11,
+      "parries": 7,
+      "interrupts": 2,
+      "damageTaken": 238,
+      "simSeconds": 90.72,
+      "waves": [
+        {
+          "wave": 1,
+          "ms": 6260,
+          "hp": 95
+        },
+        {
+          "wave": 2,
+          "ms": 7460,
+          "hp": 93
+        },
+        {
+          "wave": 3,
+          "ms": 9560,
+          "hp": 80
+        },
+        {
+          "wave": 4,
+          "ms": 3440,
+          "hp": 80
+        },
+        {
+          "wave": 5,
+          "ms": 9860,
+          "hp": 89
+        },
+        {
+          "wave": 6,
+          "ms": 7080,
+          "hp": 79
+        },
+        {
+          "wave": 7,
+          "ms": 4460,
+          "hp": 82
+        },
+        {
+          "wave": 8,
+          "ms": 8760,
+          "hp": 80
+        },
+        {
+          "wave": 9,
+          "ms": 11100,
+          "hp": 91.52000000000001
+        },
+        {
+          "wave": 10,
+          "ms": 22740,
+          "hp": 0
+        }
+      ],
+      "phase": "enemy_recovery",
+      "modal": "result",
+      "steps": 4545
+    },
+    {
+      "hero": "geralt",
+      "sector": "outskirts",
+      "policy": "passive",
+      "seed": 19,
+      "state": "gameover",
+      "wave": 4,
+      "hp": 0,
+      "maxHp": 100,
+      "kills": 10,
+      "creds": 485,
+      "cards": {
+        "charge": 1,
+        "atk_up": 1
+      },
+      "cardChoices": 2,
+      "parries": 0,
+      "interrupts": 0,
+      "damageTaken": 160,
+      "simSeconds": 50.74,
+      "waves": [
+        {
+          "wave": 1,
+          "ms": 10820,
+          "hp": 75
+        },
+        {
+          "wave": 2,
+          "ms": 14100,
+          "hp": 62
+        },
+        {
+          "wave": 3,
+          "ms": 16580,
+          "hp": 33
+        },
+        {
+          "wave": 4,
+          "ms": 9240,
+          "hp": 0
+        }
+      ],
+      "phase": "projectiles",
+      "modal": "result",
+      "steps": 2539
+    },
+    {
+      "hero": "guts",
+      "sector": "outskirts",
+      "policy": "noParry",
+      "seed": 19,
+      "state": "victory",
+      "wave": 10,
+      "hp": 38.60000000000002,
+      "maxHp": 140,
+      "kills": 30,
+      "creds": 2672,
+      "cards": {
+        "atk_up": 2,
+        "charge": 1,
+        "impact": 1,
+        "heat": 1,
+        "riposte": 1,
+        "vent": 1,
+        "overflow": 1,
+        "dragon": 1
+      },
+      "cardChoices": 9,
+      "parries": 0,
+      "interrupts": 2,
+      "damageTaken": 287,
+      "simSeconds": 97.22,
+      "waves": [
+        {
+          "wave": 1,
+          "ms": 5340,
+          "hp": 139
+        },
+        {
+          "wave": 2,
+          "ms": 5120,
+          "hp": 132
+        },
+        {
+          "wave": 3,
+          "ms": 9140,
+          "hp": 117
+        },
+        {
+          "wave": 4,
+          "ms": 11760,
+          "hp": 122
+        },
+        {
+          "wave": 5,
+          "ms": 5320,
+          "hp": 112
+        },
+        {
+          "wave": 6,
+          "ms": 7460,
+          "hp": 140
+        },
+        {
+          "wave": 7,
+          "ms": 7340,
+          "hp": 113
+        },
+        {
+          "wave": 8,
+          "ms": 9220,
+          "hp": 103.80000000000001
+        },
+        {
+          "wave": 9,
+          "ms": 10800,
+          "hp": 137.60000000000002
+        },
+        {
+          "wave": 10,
+          "ms": 25720,
+          "hp": 38.60000000000002
+        }
+      ],
+      "phase": "player_recovery",
+      "modal": "result",
+      "steps": 4869
+    },
+    {
+      "hero": "guts",
+      "sector": "outskirts",
+      "policy": "imprecise",
+      "seed": 19,
+      "state": "victory",
+      "wave": 10,
+      "hp": 110.92000000000002,
+      "maxHp": 160,
+      "kills": 30,
+      "creds": 2655,
+      "cards": {
+        "atk_up": 3,
+        "heat": 1,
+        "overflow": 1,
+        "riposte": 1,
+        "dragon": 1,
+        "vent": 1,
+        "impact": 1,
+        "hp_up": 1,
+        "leech": 1
+      },
+      "cardChoices": 11,
+      "parries": 9,
+      "interrupts": 4,
+      "damageTaken": 140.2,
+      "simSeconds": 94.62,
+      "waves": [
+        {
+          "wave": 1,
+          "ms": 5340,
+          "hp": 136
+        },
+        {
+          "wave": 2,
+          "ms": 7460,
+          "hp": 128
+        },
+        {
+          "wave": 3,
+          "ms": 8160,
+          "hp": 116
+        },
+        {
+          "wave": 4,
+          "ms": 8180,
+          "hp": 106
+        },
+        {
+          "wave": 5,
+          "ms": 7440,
+          "hp": 133
+        },
+        {
+          "wave": 6,
+          "ms": 7780,
+          "hp": 113
+        },
+        {
+          "wave": 7,
+          "ms": 7220,
+          "hp": 138
+        },
+        {
+          "wave": 8,
+          "ms": 7860,
+          "hp": 133
+        },
+        {
+          "wave": 9,
+          "ms": 10760,
+          "hp": 142.8
+        },
+        {
+          "wave": 10,
+          "ms": 24420,
+          "hp": 110.92000000000002
+        }
+      ],
+      "phase": "enemy_recovery",
+      "modal": "result",
+      "steps": 4737
+    },
+    {
+      "hero": "guts",
+      "sector": "outskirts",
+      "policy": "passive",
+      "seed": 19,
+      "state": "gameover",
+      "wave": 10,
+      "hp": 0,
+      "maxHp": 140,
+      "kills": 29,
+      "creds": 1602,
+      "cards": {
+        "leech": 1,
+        "crit_up": 1,
+        "overflow": 1,
+        "heat": 1,
+        "dragon": 1,
+        "impact": 1,
+        "vent": 1
+      },
+      "cardChoices": 7,
+      "parries": 0,
+      "interrupts": 0,
+      "damageTaken": 513.8600000000001,
+      "simSeconds": 138.24,
+      "waves": [
+        {
+          "wave": 1,
+          "ms": 8340,
+          "hp": 128
+        },
+        {
+          "wave": 2,
+          "ms": 10140,
+          "hp": 112.3
+        },
+        {
+          "wave": 3,
+          "ms": 12620,
+          "hp": 124.55999999999999
+        },
+        {
+          "wave": 4,
+          "ms": 17200,
+          "hp": 113.07999999999996
+        },
+        {
+          "wave": 5,
+          "ms": 16000,
+          "hp": 108.93999999999993
+        },
+        {
+          "wave": 6,
+          "ms": 8320,
+          "hp": 140
+        },
+        {
+          "wave": 7,
+          "ms": 20700,
+          "hp": 103.31999999999991
+        },
+        {
+          "wave": 8,
+          "ms": 17020,
+          "hp": 96.3199999999999
+        },
+        {
+          "wave": 9,
+          "ms": 19500,
+          "hp": 71.09999999999988
+        },
+        {
+          "wave": 10,
+          "ms": 8400,
+          "hp": 0
+        }
+      ],
+      "phase": "enemy_recovery",
+      "modal": "result",
+      "steps": 6918
+    },
+    {
+      "hero": "ezio",
+      "sector": "outskirts",
+      "policy": "noParry",
+      "seed": 19,
+      "state": "gameover",
+      "wave": 10,
+      "hp": 0,
+      "maxHp": 110,
+      "kills": 29,
+      "creds": 1602,
+      "cards": {
+        "hp_up": 1,
+        "charge": 1,
+        "poison": 1,
+        "marks": 1,
+        "riposte": 1,
+        "ghost": 1,
+        "rhythm": 1,
+        "overflow": 1
+      },
+      "cardChoices": 8,
+      "parries": 0,
+      "interrupts": 2,
+      "damageTaken": 344,
+      "simSeconds": 116.46,
+      "waves": [
+        {
+          "wave": 1,
+          "ms": 8160,
+          "hp": 100
+        },
+        {
+          "wave": 2,
+          "ms": 8360,
+          "hp": 90
+        },
+        {
+          "wave": 3,
+          "ms": 12620,
+          "hp": 91
+        },
+        {
+          "wave": 4,
+          "ms": 8580,
+          "hp": 82
+        },
+        {
+          "wave": 5,
+          "ms": 12720,
+          "hp": 83
+        },
+        {
+          "wave": 6,
+          "ms": 7060,
+          "hp": 104
+        },
+        {
+          "wave": 7,
+          "ms": 13240,
+          "hp": 98
+        },
+        {
+          "wave": 8,
+          "ms": 13280,
+          "hp": 104
+        },
+        {
+          "wave": 9,
+          "ms": 13220,
+          "hp": 107
+        },
+        {
+          "wave": 10,
+          "ms": 19220,
+          "hp": 0
+        }
+      ],
+      "phase": "enemy_recovery",
+      "modal": "result",
+      "steps": 5831
+    },
+    {
+      "hero": "ezio",
+      "sector": "outskirts",
+      "policy": "imprecise",
+      "seed": 19,
+      "state": "gameover",
+      "wave": 10,
+      "hp": 0,
+      "maxHp": 110,
+      "kills": 29,
+      "creds": 1612,
+      "cards": {
+        "hp_up": 1,
+        "atk_up": 2,
+        "riposte": 1,
+        "poison": 1,
+        "ghost": 1,
+        "rhythm": 1,
+        "marks": 1,
+        "overflow": 1,
+        "charge": 1
+      },
+      "cardChoices": 10,
+      "parries": 7,
+      "interrupts": 1,
+      "damageTaken": 254,
+      "simSeconds": 96.82,
+      "waves": [
+        {
+          "wave": 1,
+          "ms": 8160,
+          "hp": 95
+        },
+        {
+          "wave": 2,
+          "ms": 7460,
+          "hp": 90
+        },
+        {
+          "wave": 3,
+          "ms": 10100,
+          "hp": 106
+        },
+        {
+          "wave": 4,
+          "ms": 8580,
+          "hp": 106
+        },
+        {
+          "wave": 5,
+          "ms": 8480,
+          "hp": 100
+        },
+        {
+          "wave": 6,
+          "ms": 7520,
+          "hp": 88
+        },
+        {
+          "wave": 7,
+          "ms": 8220,
+          "hp": 88
+        },
+        {
+          "wave": 8,
+          "ms": 14380,
+          "hp": 104
+        },
+        {
+          "wave": 9,
+          "ms": 8260,
+          "hp": 98
+        },
+        {
+          "wave": 10,
+          "ms": 15660,
+          "hp": 0
+        }
+      ],
+      "phase": "enemy_recovery",
+      "modal": "result",
+      "steps": 4848
+    },
+    {
+      "hero": "ezio",
+      "sector": "outskirts",
+      "policy": "passive",
+      "seed": 19,
+      "state": "gameover",
+      "wave": 4,
+      "hp": 0,
+      "maxHp": 110,
+      "kills": 11,
+      "creds": 490,
+      "cards": {
+        "hp_up": 1,
+        "atk_up": 1
+      },
+      "cardChoices": 2,
+      "parries": 0,
+      "interrupts": 0,
+      "damageTaken": 204,
+      "simSeconds": 57.9,
+      "waves": [
+        {
+          "wave": 1,
+          "ms": 12060,
+          "hp": 87
+        },
+        {
+          "wave": 2,
+          "ms": 13980,
+          "hp": 96
+        },
+        {
+          "wave": 3,
+          "ms": 15340,
+          "hp": 71
+        },
+        {
+          "wave": 4,
+          "ms": 16520,
+          "hp": 0
+        }
+      ],
+      "phase": "projectiles",
+      "modal": "result",
+      "steps": 2897
+    }
+  ],
+  "checks": [
+    "geralt naturally wins outskirts",
+    "geralt outskirts has 8–12 choices",
+    "geralt naturally wins industrial",
+    "geralt industrial has 8–12 choices",
+    "geralt naturally wins perimeter",
+    "geralt perimeter has 8–12 choices",
+    "geralt naturally wins server",
+    "guts naturally wins outskirts",
+    "guts outskirts has 8–12 choices",
+    "guts naturally wins industrial",
+    "guts industrial has 8–12 choices",
+    "guts naturally wins perimeter",
+    "guts perimeter has 8–12 choices",
+    "guts naturally wins server",
+    "ezio naturally wins outskirts",
+    "ezio outskirts has 8–12 choices",
+    "ezio naturally wins industrial",
+    "ezio industrial has 8–12 choices",
+    "ezio naturally wins perimeter",
+    "ezio perimeter has 8–12 choices",
+    "ezio naturally wins server",
+    "sequential campaign outskirts",
+    "sequential campaign industrial",
+    "sequential campaign perimeter",
+    "sequential campaign server",
+    "earned courier and evidence unlock public ending",
+    "reload does not duplicate kill credits or account kills",
+    "all four safe training exercises work through intended inputs",
+    "zero uncaught browser exceptions"
+  ],
+  "errors": [],
+  "campaign": [
+    {
+      "hero": "geralt",
+      "sector": "outskirts",
+      "policy": "expert",
+      "seed": 101,
+      "state": "victory",
+      "wave": 10,
+      "hp": 93,
+      "maxHp": 120,
+      "kills": 30,
+      "creds": 2857,
+      "cards": {
+        "crit_up": 1,
+        "atk_up": 2,
+        "ember": 1,
+        "riposte": 1,
+        "renewal": 1,
+        "discharge": 1,
+        "conduction": 1,
+        "overflow": 1,
+        "hp_up": 1
+      },
+      "cardChoices": 10,
+      "parries": 28,
+      "interrupts": 4,
+      "damageTaken": 54,
+      "simSeconds": 105.24,
+      "waves": [
+        {
+          "wave": 1,
+          "ms": 6640,
+          "hp": 100
+        },
+        {
+          "wave": 2,
+          "ms": 8240,
+          "hp": 100
+        },
+        {
+          "wave": 3,
+          "ms": 2880,
+          "hp": 100
+        },
+        {
+          "wave": 4,
+          "ms": 10700,
+          "hp": 100
+        },
+        {
+          "wave": 5,
+          "ms": 8780,
+          "hp": 100
+        },
+        {
+          "wave": 6,
+          "ms": 2140,
+          "hp": 100
+        },
+        {
+          "wave": 7,
+          "ms": 10500,
+          "hp": 100
+        },
+        {
+          "wave": 8,
+          "ms": 8400,
+          "hp": 100
+        },
+        {
+          "wave": 9,
+          "ms": 9000,
+          "hp": 100
+        },
+        {
+          "wave": 10,
+          "ms": 37960,
+          "hp": 93
+        }
+      ],
+      "phase": "enemy_recovery",
+      "modal": "result",
+      "steps": 5267
+    },
+    {
+      "hero": "geralt",
+      "sector": "industrial",
+      "policy": "expert",
+      "seed": 101,
+      "state": "victory",
+      "wave": 10,
+      "hp": 200,
+      "maxHp": 200,
+      "kills": 30,
+      "creds": 4423,
+      "cards": {
+        "hp_up": 2,
+        "ember": 1,
+        "riposte": 1,
+        "atk_up": 2,
+        "renewal": 1,
+        "conduction": 1
+      },
+      "cardChoices": 8,
+      "parries": 20,
+      "interrupts": 2,
+      "damageTaken": 36,
+      "simSeconds": 84.5,
+      "waves": [
+        {
+          "wave": 1,
+          "ms": 6140,
+          "hp": 160
+        },
+        {
+          "wave": 2,
+          "ms": 6000,
+          "hp": 180
+        },
+        {
+          "wave": 3,
+          "ms": 7420,
+          "hp": 200
+        },
+        {
+          "wave": 4,
+          "ms": 2880,
+          "hp": 200
+        },
+        {
+          "wave": 5,
+          "ms": 7700,
+          "hp": 200
+        },
+        {
+          "wave": 6,
+          "ms": 7080,
+          "hp": 200
+        },
+        {
+          "wave": 7,
+          "ms": 3560,
+          "hp": 200
+        },
+        {
+          "wave": 8,
+          "ms": 7820,
+          "hp": 200
+        },
+        {
+          "wave": 9,
+          "ms": 8400,
+          "hp": 200
+        },
+        {
+          "wave": 10,
+          "ms": 27500,
+          "hp": 200
+        }
+      ],
+      "phase": "settle",
+      "modal": "result",
+      "steps": 4230
+    },
+    {
+      "hero": "geralt",
+      "sector": "perimeter",
+      "policy": "expert",
+      "seed": 101,
+      "state": "victory",
+      "wave": 10,
+      "hp": 138.40000000000003,
+      "maxHp": 160,
+      "kills": 30,
+      "creds": 6128,
+      "cards": {
+        "charge": 1,
+        "def_up": 1,
+        "ember": 1,
+        "riposte": 1,
+        "renewal": 1,
+        "discharge": 1,
+        "conduction": 1,
+        "atk_up": 1
+      },
+      "cardChoices": 8,
+      "parries": 18,
+      "interrupts": 2,
+      "damageTaken": 69,
+      "simSeconds": 84.18,
+      "waves": [
+        {
+          "wave": 1,
+          "ms": 6260,
+          "hp": 160
+        },
+        {
+          "wave": 2,
+          "ms": 6920,
+          "hp": 160
+        },
+        {
+          "wave": 3,
+          "ms": 5820,
+          "hp": 160
+        },
+        {
+          "wave": 4,
+          "ms": 10700,
+          "hp": 153.60000000000002
+        },
+        {
+          "wave": 5,
+          "ms": 6720,
+          "hp": 158.40000000000003
+        },
+        {
+          "wave": 6,
+          "ms": 480,
+          "hp": 158.40000000000003
+        },
+        {
+          "wave": 7,
+          "ms": 4820,
+          "hp": 158.40000000000003
+        },
+        {
+          "wave": 8,
+          "ms": 8860,
+          "hp": 160
+        },
+        {
+          "wave": 9,
+          "ms": 5880,
+          "hp": 143
+        },
+        {
+          "wave": 10,
+          "ms": 27720,
+          "hp": 138.40000000000003
+        }
+      ],
+      "phase": "enemy_recovery",
+      "modal": "result",
+      "steps": 4213
+    },
+    {
+      "hero": "geralt",
+      "sector": "server",
+      "policy": "expert",
+      "seed": 101,
+      "state": "victory",
+      "wave": 3,
+      "hp": 160,
+      "maxHp": 160,
+      "kills": 6,
+      "creds": 4827,
+      "cards": {
+        "atk_up": 2,
+        "renewal": 1
+      },
+      "cardChoices": 3,
+      "parries": 11,
+      "interrupts": 0,
+      "damageTaken": 15,
+      "simSeconds": 40.38,
+      "waves": [
+        {
+          "wave": 1,
+          "ms": 7440,
+          "hp": 160
+        },
+        {
+          "wave": 2,
+          "ms": 8720,
+          "hp": 149.8
+        },
+        {
+          "wave": 3,
+          "ms": 24220,
+          "hp": 160
+        }
+      ],
+      "phase": "settle",
+      "modal": "result",
+      "steps": 2019
+    }
+  ],
+  "checkpoint": {
+    "before": 15,
+    "bankBefore": 15,
+    "bankAfter": 15,
+    "killsBefore": 1,
+    "killsAfter": 1
+  },
+  "training": {
+    "stages": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "hp": 100,
+    "bank": 0
+  }
+}

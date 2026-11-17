@@ -1,0 +1,6 @@
+{
+ "method":"Manually placed midpoint between boots (or drone centre), in original source image pixels. Y uses lowest opaque boot/pod edge.",
+ "geralt":[325,960,325,975],"guts":[320,970,250,940],"ezio":[347,985,385,995],
+ "gangster":[390,1110,375,1160],"guard":[345,960,312,945],"boss":[330,965,330,955],
+ "dog":[335,970,370,985],"drone":[329,968,338,956]
+}

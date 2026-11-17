@@ -1,0 +1,17 @@
+{
+  "checks": [
+    "dedicated main menu is the first active scene",
+    "six 16-frame actors, three 64-second tracks, and 12 SFX load",
+    "all three illustrated hero cards select their hero",
+    "music volume control updates saved settings",
+    "locked sectors cannot be started",
+    "boss encounter switches to the boss soundtrack",
+    "sector completions unlock the next sector, with distinct environment art",
+    "replaying a completed sector awards 50% credits",
+    "sector progress and volume survive browser reload",
+    "new menu fits a 960×540 viewport",
+    "no JavaScript errors or missing asset files"
+  ],
+  "errors": [],
+  "missing": []
+}

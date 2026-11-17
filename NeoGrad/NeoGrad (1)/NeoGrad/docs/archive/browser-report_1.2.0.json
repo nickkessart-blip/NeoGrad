@@ -1,0 +1,88 @@
+{
+  "checks": [
+    "WebGL boot and hub render",
+    "all hub tabs render",
+    "reload retains selected hero, credits, and purchased upgrade",
+    "berserk, injector, frozen pause, swept laser, FPS-independent missile, target death during windup",
+    "assassin invisibility evades one hit, then expires",
+    "fifth assassin autoattack is critical even when normal crit roll fails",
+    "Quen absorbs exactly one attack",
+    "12-card cap, offscreen damage prohibition, and 250/800 ms parry",
+    "geralt completes ten waves with 8–12 card choices",
+    "guts completes ten waves with 8–12 card choices",
+    "ezio completes ten waves with 8–12 card choices",
+    "victory continues into endless mode without duplicate payout",
+    "game over stops simulation and returns to hub",
+    "repeated scene changes do not accumulate keyboard listeners",
+    "960×540 viewport fits the full canvas",
+    "only the current game scene remains active",
+    "zero uncaught JavaScript errors"
+  ],
+  "runs": [
+    {
+      "hero": "geralt",
+      "state": "victory",
+      "wave": 10,
+      "hp": 180,
+      "kills": 41,
+      "credits": 1520,
+      "cardChoices": 12,
+      "seconds": 350.6,
+      "phase": "enemy_recovery",
+      "maxPhase": 140,
+      "log": {
+        "advance": 2044,
+        "player_windup": 1539,
+        "player_recovery": 5316,
+        "enemy_windup": 4054,
+        "enemy_recovery": 3264,
+        "enemy_retreat": 24,
+        "projectiles": 1289
+      }
+    },
+    {
+      "hero": "guts",
+      "state": "victory",
+      "wave": 10,
+      "hp": 240,
+      "kills": 41,
+      "credits": 1520,
+      "cardChoices": 12,
+      "seconds": 259.78000000000003,
+      "phase": "player_recovery",
+      "maxPhase": 120,
+      "log": {
+        "advance": 2132,
+        "player_windup": 1161,
+        "player_recovery": 4010,
+        "enemy_windup": 2494,
+        "enemy_recovery": 2281,
+        "enemy_retreat": 60,
+        "projectiles": 851
+      }
+    },
+    {
+      "hero": "ezio",
+      "state": "victory",
+      "wave": 10,
+      "hp": 170,
+      "kills": 41,
+      "credits": 1520,
+      "cardChoices": 12,
+      "seconds": 297.48,
+      "phase": "player_recovery",
+      "maxPhase": 120,
+      "log": {
+        "advance": 2102,
+        "player_windup": 1359,
+        "player_recovery": 4693,
+        "enemy_windup": 2927,
+        "enemy_recovery": 2853,
+        "settle": 103,
+        "projectiles": 777,
+        "enemy_retreat": 60
+      }
+    }
+  ],
+  "errors": []
+}

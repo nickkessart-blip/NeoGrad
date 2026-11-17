@@ -1,0 +1,257 @@
+{
+  "protocol": "Prepared states of actual Player/Enemy/BattleScene for effects and edge cases; UI uses native pointer/keyboard actions. These tests are not natural victories.",
+  "checks": [
+    "menu loads without closed sectors, full actors or decoded music",
+    "native keyboard Enter opens focused menu button",
+    "hub tab Импланты",
+    "hub tab Протокол",
+    "hub tab Терминал",
+    "hub tab Настройки",
+    "hub tab Наёмники",
+    "remapping swaps collisions and persists",
+    "invalid import UI preserves profile",
+    "export produces a usable JSON file",
+    "validated import writes selected profile",
+    "backup recovers original profile",
+    "common vamp",
+    "common riposte",
+    "common shield",
+    "common absorb",
+    "common paused",
+    "common reduced",
+    "common low",
+    "common off",
+    "common final",
+    "geralt burn",
+    "geralt dot",
+    "geralt chain",
+    "geralt discharge",
+    "geralt renewal",
+    "guts heat",
+    "guts vent",
+    "guts brace",
+    "guts stun",
+    "guts interrupt",
+    "guts dragon",
+    "ezio marks",
+    "ezio poison",
+    "ezio consume",
+    "ezio rhythm",
+    "ezio refund",
+    "ezio reset",
+    "ezio one",
+    "full 200 ms consumed and 500 ms stall pauses explicitly",
+    "Quen discharge native button remains usable during W cooldown",
+    "stale modal handler cannot duplicate a card",
+    "contact stays on attack pose at 60 FPS input",
+    "contact stays on attack pose at 30 FPS input",
+    "contact stays on attack pose at 15 FPS input",
+    "contact stays on attack pose at 5 FPS input",
+    "centred canvas 1280x720",
+    "readable native controls 1280x720",
+    "centred canvas 844x390",
+    "readable native controls 844x390",
+    "centred canvas 390x844",
+    "readable native controls 390x844",
+    "native control works after camera scroll",
+    "touch control acts on press before release",
+    "checkpoint restores only allowlisted player fields",
+    "low profile uses smaller atlases and releases previous hero",
+    "no missing local resources or uncaught JavaScript errors"
+  ],
+  "metrics": {
+    "stall": {
+      "elapsed": 200,
+      "paused": true,
+      "text": "ИГРА ПРИОСТАНОВЛЕНА ПОСЛЕ ЗАДЕРЖКИ"
+    },
+    "contacts": [
+      {
+        "fps": 60,
+        "frame": 2
+      },
+      {
+        "fps": 30,
+        "frame": 2
+      },
+      {
+        "fps": 15,
+        "frame": 2
+      },
+      {
+        "fps": 5,
+        "frame": 2
+      }
+    ],
+    "viewports": [
+      {
+        "width": 1280,
+        "height": 720,
+        "canvas": {
+          "x": 0,
+          "y": 0,
+          "w": 1280,
+          "h": 720
+        },
+        "buttons": [
+          {
+            "w": 240,
+            "h": 68
+          },
+          {
+            "w": 240,
+            "h": 68
+          },
+          {
+            "w": 240,
+            "h": 68
+          },
+          {
+            "w": 240,
+            "h": 68
+          },
+          {
+            "w": 240,
+            "h": 68
+          }
+        ],
+        "hpFont": 14
+      },
+      {
+        "width": 844,
+        "height": 390,
+        "canvas": {
+          "x": 75,
+          "y": 0,
+          "w": 693.328125,
+          "h": 390
+        },
+        "buttons": [
+          {
+            "w": 193.28125,
+            "h": 56
+          },
+          {
+            "w": 148.671875,
+            "h": 56
+          },
+          {
+            "w": 148.6875,
+            "h": 56
+          },
+          {
+            "w": 148.671875,
+            "h": 56
+          },
+          {
+            "w": 148.671875,
+            "h": 56
+          }
+        ],
+        "hpFont": 12
+      },
+      {
+        "width": 390,
+        "height": 844,
+        "canvas": {
+          "x": 0,
+          "y": 312,
+          "w": 390,
+          "h": 219.375
+        },
+        "buttons": [
+          {
+            "w": 135.75,
+            "h": 135
+          },
+          {
+            "w": 113.125,
+            "h": 64.5
+          },
+          {
+            "w": 113.125,
+            "h": 64.5
+          },
+          {
+            "w": 113.125,
+            "h": 64.5
+          },
+          {
+            "w": 113.125,
+            "h": 64.5
+          }
+        ],
+        "hpFont": 13
+      }
+    ],
+    "lowResources": {
+      "images": [
+        {
+          "key": "art_hub_bg",
+          "w": 960,
+          "h": 540,
+          "rgba": 2073600
+        },
+        {
+          "key": "art_gangster",
+          "w": 512,
+          "h": 512,
+          "rgba": 1048576
+        },
+        {
+          "key": "art_guts",
+          "w": 512,
+          "h": 512,
+          "rgba": 1048576
+        },
+        {
+          "key": "art_boss",
+          "w": 512,
+          "h": 512,
+          "rgba": 1048576
+        },
+        {
+          "key": "art_dog",
+          "w": 512,
+          "h": 512,
+          "rgba": 1048576
+        },
+        {
+          "key": "art_guard",
+          "w": 512,
+          "h": 512,
+          "rgba": 1048576
+        },
+        {
+          "key": "art_drone",
+          "w": 512,
+          "h": 512,
+          "rgba": 1048576
+        },
+        {
+          "key": "art_city_far",
+          "w": 960,
+          "h": 540,
+          "rgba": 2073600
+        },
+        {
+          "key": "art_city_road",
+          "w": 960,
+          "h": 540,
+          "rgba": 2073600
+        },
+        {
+          "key": "art_city_mid",
+          "w": 960,
+          "h": 540,
+          "rgba": 2073600
+        }
+      ],
+      "bytes": 14585856,
+      "oldHero": false,
+      "musicInCache": false
+    }
+  },
+  "errors": [],
+  "badResponses": []
+}

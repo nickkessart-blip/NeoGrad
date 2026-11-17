@@ -1,0 +1,241 @@
+{
+  "protocol": "Real contract victory, then native continuation into two complete veteran cycles; no forced outcomes.",
+  "checks": [
+    "contract completed naturally before continuation",
+    "first veteran cycle reaches its own extraction choice",
+    "second veteran cycle reaches extraction without HP inflation",
+    "cycle modifiers and rage conversion remain useful at 12 cards",
+    "continuation does not record duplicate contract wins",
+    "extraction preserves bank and clears active checkpoint",
+    "no uncaught JS errors or missing files"
+  ],
+  "contract": {
+    "hero": "geralt",
+    "sector": "outskirts",
+    "policy": "expert",
+    "seed": 321,
+    "state": "victory",
+    "wave": 10,
+    "hp": 120,
+    "maxHp": 120,
+    "kills": 30,
+    "creds": 2530,
+    "cards": {
+      "atk_up": 2,
+      "hp_up": 1,
+      "renewal": 1,
+      "ember": 1,
+      "riposte": 1,
+      "discharge": 1,
+      "overflow": 1,
+      "conduction": 1,
+      "def_up": 1,
+      "leech": 1,
+      "crit_up": 1
+    },
+    "cardChoices": 12,
+    "parries": 25,
+    "interrupts": 7,
+    "damageTaken": 0,
+    "simSeconds": 101.2566574,
+    "waves": [
+      {
+        "wave": 1,
+        "ms": 6640,
+        "hp": 100
+      },
+      {
+        "wave": 2,
+        "ms": 7460,
+        "hp": 120
+      },
+      {
+        "wave": 3,
+        "ms": 3380,
+        "hp": 120
+      },
+      {
+        "wave": 4,
+        "ms": 9800,
+        "hp": 120
+      },
+      {
+        "wave": 5,
+        "ms": 7519.999999999996,
+        "hp": 120
+      },
+      {
+        "wave": 6,
+        "ms": 4680,
+        "hp": 120
+      },
+      {
+        "wave": 7,
+        "ms": 7540,
+        "hp": 120
+      },
+      {
+        "wave": 8,
+        "ms": 10780,
+        "hp": 120
+      },
+      {
+        "wave": 9,
+        "ms": 6700,
+        "hp": 120
+      },
+      {
+        "wave": 10,
+        "ms": 36740,
+        "hp": 120
+      }
+    ],
+    "phase": "player_recovery",
+    "modal": "result",
+    "steps": 5072
+  },
+  "cycle1": {
+    "hero": "geralt",
+    "sector": "outskirts",
+    "policy": "expert",
+    "seed": 322,
+    "state": "playing",
+    "wave": 15,
+    "hp": 120,
+    "maxHp": 120,
+    "kills": 47,
+    "creds": 4590,
+    "cards": {
+      "atk_up": 2,
+      "hp_up": 1,
+      "renewal": 1,
+      "ember": 1,
+      "riposte": 1,
+      "discharge": 1,
+      "overflow": 1,
+      "conduction": 1,
+      "def_up": 1,
+      "leech": 1,
+      "crit_up": 1
+    },
+    "cardChoices": 12,
+    "parries": 41,
+    "interrupts": 10,
+    "damageTaken": 2,
+    "simSeconds": 158.2166574,
+    "waves": [
+      {
+        "wave": 10,
+        "ms": 20,
+        "hp": 120
+      },
+      {
+        "wave": 11,
+        "ms": 7900,
+        "hp": 120
+      },
+      {
+        "wave": 12,
+        "ms": 3400,
+        "hp": 120
+      },
+      {
+        "wave": 13,
+        "ms": 10000,
+        "hp": 120
+      },
+      {
+        "wave": 14,
+        "ms": 8580,
+        "hp": 120
+      },
+      {
+        "wave": 15,
+        "ms": 27060,
+        "hp": 120
+      }
+    ],
+    "phase": "player_recovery",
+    "modal": "cycle",
+    "steps": 2849
+  },
+  "cycle2": {
+    "hero": "geralt",
+    "sector": "outskirts",
+    "policy": "expert",
+    "seed": 323,
+    "state": "playing",
+    "wave": 20,
+    "hp": 120,
+    "maxHp": 120,
+    "kills": 64,
+    "creds": 7100,
+    "cards": {
+      "atk_up": 2,
+      "hp_up": 1,
+      "renewal": 1,
+      "ember": 1,
+      "riposte": 1,
+      "discharge": 1,
+      "overflow": 1,
+      "conduction": 1,
+      "def_up": 1,
+      "leech": 1,
+      "crit_up": 1
+    },
+    "cardChoices": 12,
+    "parries": 61,
+    "interrupts": 13,
+    "damageTaken": 6,
+    "simSeconds": 218.3966574,
+    "waves": [
+      {
+        "wave": 15,
+        "ms": 20,
+        "hp": 120
+      },
+      {
+        "wave": 16,
+        "ms": 5340,
+        "hp": 120
+      },
+      {
+        "wave": 17,
+        "ms": 8740,
+        "hp": 120
+      },
+      {
+        "wave": 18,
+        "ms": 8680,
+        "hp": 120
+      },
+      {
+        "wave": 19,
+        "ms": 2140,
+        "hp": 120
+      },
+      {
+        "wave": 20,
+        "ms": 35260,
+        "hp": 120
+      }
+    ],
+    "phase": "enemy_recovery",
+    "modal": "cycle",
+    "steps": 3010
+  },
+  "state": {
+    "scale": 1.3224999999999998,
+    "mods": {
+      "armor": 1,
+      "haste": 1,
+      "pack": 0
+    },
+    "creds": 7100,
+    "rage": 0,
+    "cards": 12,
+    "paid": 107,
+    "wins": 1,
+    "bank": 7100
+  }
+}

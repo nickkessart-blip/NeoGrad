@@ -1,0 +1,15 @@
+{
+  "results": [
+    {
+      "check": "archive recovery after reload without new battle",
+      "pass": true
+    },
+    {
+      "check": "no JS errors or missing resources",
+      "pass": true
+    }
+  ],
+  "errors": [],
+  "badResponses": [],
+  "images": "Screenshots used internally only; not included in deliverables."
+}

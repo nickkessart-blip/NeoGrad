@@ -1,0 +1,25 @@
+✔ canonical parry, heroes, boss baseline and purchase formula survive (2.552127ms)
+✔ armor, crit scope helper and swept collision (0.464862ms)
+✔ one boss per district, server finale and bounded veteran scaling (0.824118ms)
+✔ all normal stages introduce dogs, drones and elites (0.207642ms)
+✔ all heroes have two real card routes, tiers and caps enforced (1.084825ms)
+✔ card application updates HP and crit together, never exceeds declared limit (0.431987ms)
+✔ dependent synergy only appears with prerequisite and seventh card (0.22759ms)
+✔ save v3 excess levels refund exact historical price exactly once (0.421172ms)
+✔ legacy v1 reflex and attack cost refunds are retained (0.362732ms)
+✔ malformed storage sanitizes and unavailable storage keeps playable profile (0.881348ms)
+✔ JSON export, preview and import retain completed content and make backup (1.730043ms)
+✔ invalid or future imports leave both profile and backup unchanged (1.431625ms)
+✔ binding sanitization never produces conflicts or unsafe keys (0.222616ms)
+✔ regional base/repeat payments stay equal and later districts pay more (0.124748ms)
+✔ low FPS consumes all 200 ms in bounded steps; long stalls pause (0.144419ms)
+✔ story messages deduplicate and ending is written once (0.74069ms)
+✔ pre-first-wave checkpoint has a valid next encounter (0.316353ms)
+ℹ tests 17
+ℹ suites 0
+ℹ pass 17
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 160.072634

@@ -1,0 +1,15 @@
+{
+  "name":"riftblade-zero",
+  "version":"3.0.0",
+  "private":true,
+  "description":"Offline Phaser game; npm is optional developer tooling only",
+  "engines":{"node":">=22"},
+  "scripts":{
+    "test":"node --test tests/core.test.cjs",
+    "qa:gameplay":"node tests/gameplay.cjs",
+    "qa:regression":"node tests/regression.cjs",
+    "qa:endless":"node tests/endless.cjs",
+    "build:art":"node tools/build_art.cjs && node tools/build_ui.cjs"
+  },
+  "devDependencies":{"playwright":"1.62.1","sharp":"0.35.5"}
+}

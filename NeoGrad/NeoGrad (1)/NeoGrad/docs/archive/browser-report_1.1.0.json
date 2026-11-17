@@ -1,0 +1,81 @@
+{
+  "checks": [
+    "WebGL boot and hub render",
+    "all hub tabs render",
+    "reload retains selected hero, credits, and purchased upgrade",
+    "berserk, injector, frozen pause, swept laser, FPS-independent missile, target death during windup",
+    "assassin invisibility blocks damage",
+    "fifth assassin autoattack is critical even when normal crit roll fails",
+    "Quen absorbs exactly one attack",
+    "geralt completes all five waves with two bosses",
+    "guts completes all five waves with two bosses",
+    "ezio completes all five waves with two bosses",
+    "victory continues into endless mode without duplicate payout",
+    "game over stops simulation and returns to hub",
+    "repeated scene changes do not accumulate keyboard listeners",
+    "960×540 viewport fits the full canvas",
+    "only the current game scene remains active",
+    "zero uncaught JavaScript errors"
+  ],
+  "runs": [
+    {
+      "hero": "geralt",
+      "state": "victory",
+      "wave": 5,
+      "hp": 160,
+      "kills": 14,
+      "credits": 730,
+      "seconds": 72.14,
+      "phase": "advance",
+      "maxPhase": 86,
+      "log": {
+        "advance": 709,
+        "player_windup": 315,
+        "player_recovery": 1094,
+        "enemy_windup": 635,
+        "enemy_recovery": 617,
+        "projectiles": 237
+      }
+    },
+    {
+      "hero": "guts",
+      "state": "victory",
+      "wave": 5,
+      "hp": 180,
+      "kills": 14,
+      "credits": 730,
+      "seconds": 63.800000000000004,
+      "phase": "player_recovery",
+      "maxPhase": 86,
+      "log": {
+        "advance": 773,
+        "player_windup": 279,
+        "player_recovery": 969,
+        "enemy_windup": 538,
+        "enemy_recovery": 467,
+        "projectiles": 164
+      }
+    },
+    {
+      "hero": "ezio",
+      "state": "victory",
+      "wave": 5,
+      "hp": 150,
+      "kills": 14,
+      "credits": 730,
+      "seconds": 76.58,
+      "phase": "player_recovery",
+      "maxPhase": 86,
+      "log": {
+        "advance": 778,
+        "player_windup": 333,
+        "player_recovery": 1154,
+        "settle": 17,
+        "enemy_windup": 705,
+        "enemy_recovery": 678,
+        "projectiles": 164
+      }
+    }
+  ],
+  "errors": []
+}

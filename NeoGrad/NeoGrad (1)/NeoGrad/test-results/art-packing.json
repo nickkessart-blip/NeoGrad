@@ -1,0 +1,103 @@
+{
+  "frames": 32,
+  "opaqueCellEdgePixels": 0,
+  "method": "Alpha connected-component packing, fixed model scale, shared foot pivot, originals retained.",
+  "actors": {
+    "geralt": {
+      "source": [
+        1254,
+        1254
+      ],
+      "sourceComponents": 9,
+      "frames": 4,
+      "cell": 384,
+      "referenceHeight": 189,
+      "opaqueCellEdgePixels": 0,
+      "sourceSHA256": "deb81ff08c7f5ff387bb4bed5189181bfbbc159dcac8f73059462a833f616c10"
+    },
+    "guts": {
+      "source": [
+        1254,
+        1254
+      ],
+      "sourceComponents": 15,
+      "frames": 4,
+      "cell": 384,
+      "referenceHeight": 171,
+      "opaqueCellEdgePixels": 0,
+      "sourceSHA256": "b7aa491a1b5beed6b62cafe3c818b17cd99c90742135f957e231d055a8d5c05d"
+    },
+    "ezio": {
+      "source": [
+        1254,
+        1254
+      ],
+      "sourceComponents": 6,
+      "frames": 4,
+      "cell": 384,
+      "referenceHeight": 264,
+      "opaqueCellEdgePixels": 0,
+      "sourceSHA256": "32fa2d26aa8a353def7191c7868fd3fd2f985df882ab8cc4fbf32e8855f63dd3"
+    },
+    "gangster": {
+      "source": [
+        1442,
+        1091
+      ],
+      "sourceComponents": 7,
+      "frames": 4,
+      "cell": 384,
+      "referenceHeight": 188,
+      "opaqueCellEdgePixels": 0,
+      "sourceSHA256": "72c59c70118e0523c84e1de24cb4bf53b9b4157ffb6205c6f60aad9f964bb30c"
+    },
+    "guard": {
+      "source": [
+        1254,
+        1254
+      ],
+      "sourceComponents": 4,
+      "frames": 4,
+      "cell": 384,
+      "referenceHeight": 336,
+      "opaqueCellEdgePixels": 0,
+      "sourceSHA256": "5427c8deccfc5cd9399f27fbf543d9f10c137b31e86d6fde82ab15fac67aaab4"
+    },
+    "boss": {
+      "source": [
+        1254,
+        1254
+      ],
+      "sourceComponents": 4,
+      "frames": 4,
+      "cell": 384,
+      "referenceHeight": 218,
+      "opaqueCellEdgePixels": 0,
+      "sourceSHA256": "76d38a16365ac7c17f87e5388ec25132130d0c2d5202d61bf7e516c47399032b"
+    },
+    "dog": {
+      "source": [
+        1254,
+        1254
+      ],
+      "sourceComponents": 5,
+      "frames": 4,
+      "cell": 384,
+      "referenceHeight": 227,
+      "opaqueCellEdgePixels": 0,
+      "sourceSHA256": "5bdb520ac446df8a83f52170a41b923e71a3a67a3059862c77fd0e3950b2f5cf"
+    },
+    "drone": {
+      "source": [
+        1254,
+        1254
+      ],
+      "sourceComponents": 4,
+      "frames": 4,
+      "cell": 384,
+      "referenceHeight": 240,
+      "opaqueCellEdgePixels": 0,
+      "sourceSHA256": "31438cb8ee9006fcabd804faa9c477c287b117ad12d03fa7bc579c60f89ae714"
+    }
+  }
+}

@@ -1,0 +1,1205 @@
+{
+  "game": "Riftblade: Zero",
+  "version": "3.0.0",
+  "date": "2026-10-29",
+  "baseline_zip_sha256": "ce1e12597a673ce673d749233dd2ef5f7b1631c62648fee8c1d7f07e86e82a5d",
+  "canon_sha256": "99aa5eb06dccb4363ff07aac4a832bb292485685052610a3025d1e809df89af6",
+  "text_bundle_files": [
+    "CHANGELOG.md",
+    "README.md",
+    "apply.bat",
+    "assets/audio/score.json",
+    "assets/manifest.json",
+    "assets/sprites/layouts.json",
+    "assets/v3/layouts.json",
+    "assets/v3/ui/attack.svg",
+    "assets/v3/ui/build.svg",
+    "assets/v3/ui/credits.svg",
+    "assets/v3/ui/crit.svg",
+    "assets/v3/ui/defense.svg",
+    "assets/v3/ui/ezio_q.svg",
+    "assets/v3/ui/ezio_ult.svg",
+    "assets/v3/ui/ezio_w.svg",
+    "assets/v3/ui/geralt_q.svg",
+    "assets/v3/ui/geralt_ult.svg",
+    "assets/v3/ui/geralt_w.svg",
+    "assets/v3/ui/guts_q.svg",
+    "assets/v3/ui/guts_ult.svg",
+    "assets/v3/ui/guts_w.svg",
+    "assets/v3/ui/hp.svg",
+    "assets/v3/ui/inject.svg",
+    "assets/v3/ui/parry.svg",
+    "docs/AUDIT.md",
+    "docs/BALANCE.md",
+    "docs/DESIGN_STATUS.md",
+    "docs/GAME_BIBLE.md",
+    "docs/GAME_DESIGN.md",
+    "docs/ORIGINAL_MANIFEST.json",
+    "docs/RELEASE_3.0.md",
+    "docs/VERIFICATION.md",
+    "docs/archive/2.0/AUDIT.md",
+    "docs/archive/2.0/DESIGN_STATUS.md",
+    "docs/archive/2.0/VERIFICATION.md",
+    "docs/archive/AUDIT_1.1.0.md",
+    "docs/archive/AUDIT_1.2.0.md",
+    "docs/archive/DESIGN_STATUS_1.2.0.md",
+    "docs/archive/VERIFICATION_1.1.0.md",
+    "docs/archive/VERIFICATION_1.2.0.md",
+    "docs/archive/browser-report_1.1.0.json",
+    "docs/archive/browser-report_1.2.0.json",
+    "docs/art/RELEASE_2.0.md",
+    "docs/art/RELEASE_3.0.md",
+    "docs/art/image_prompts.json",
+    "docs/art/image_prompts_3.0.json",
+    "docs/art/source_anchors_3.0.json",
+    "docs/browser-report.json",
+    "docs/development/DECISIONS.md",
+    "docs/development/NEXT.md",
+    "docs/development/PIPELINE.md",
+    "docs/development/REVIEW_STATUS.md",
+    "docs/development/balance_snapshot.json",
+    "docs/development/review_status.json",
+    "docs/presentation-report.json",
+    "docs/reference/GDD_v5.1_and_BIBLE_v6.1.txt",
+    "docs/reference/ORIGINAL_CANON_SHA256.txt",
+    "docs/reviews/Riftblade_Zero_Review.md",
+    "docs/reviews/Riftblade_Zero_Visual_Review.md",
+    "docs/reviews/findings.json",
+    "docs/reviews/tasks.json",
+    "index.html",
+    "js/data.js",
+    "js/entities/Enemy.js",
+    "js/entities/Laser.js",
+    "js/entities/Missile.js",
+    "js/entities/Player.js",
+    "js/main.js",
+    "js/scenes/AssetsScene.js",
+    "js/scenes/BattleScene.js",
+    "js/scenes/BootScene.js",
+    "js/scenes/HubScene.js",
+    "js/scenes/LevelScene.js",
+    "js/scenes/MenuScene.js",
+    "js/systems/Art.js",
+    "js/systems/Combat.js",
+    "js/systems/Music.js",
+    "js/systems/SFX.js",
+    "js/systems/Save.js",
+    "js/systems/Shell.js",
+    "js/systems/Story.js",
+    "js/systems/WorldArt.js",
+    "js/textures.js",
+    "js/ui/UI.js",
+    "package.json",
+    "start.bat",
+    "start.py",
+    "styles.css",
+    "test-results/art-packing.json",
+    "test-results/audio-3.0.json",
+    "test-results/endless.json",
+    "test-results/gameplay-before-art.json",
+    "test-results/gameplay.json",
+    "test-results/launcher.txt",
+    "test-results/regression.json",
+    "test-results/scene-inspection.json",
+    "test-results/unit.txt",
+    "tests/archive/browser.test.cjs.txt",
+    "tests/archive/core.test.cjs.txt",
+    "tests/archive/docs-browser.test.cjs.txt",
+    "tests/archive/presentation.test.cjs.txt",
+    "tests/core.test.cjs",
+    "tests/endless.cjs",
+    "tests/gameplay.cjs",
+    "tests/lib/browser.cjs",
+    "tests/lib/strategy.cjs",
+    "tests/regression.cjs",
+    "tests/test_launcher.py",
+    "tools/apply_patch.ps1",
+    "tools/art/inspect_assets.cjs",
+    "tools/build_art.cjs",
+    "tools/build_ui.cjs",
+    "tools/compose_audio.py",
+    "tools/package_release.py",
+    "tools/polish_audio.py",
+    "tools/update_docs.cjs",
+    "tools/verify_release.py",
+    "vendor/PHASER_LICENSE.txt",
+    "vendor/phaser.min.js"
+  ],
+  "files": [
+    {
+      "path": "CHANGELOG.md",
+      "size": 2838,
+      "sha256": "d60f220f174caddf741941bb2f8f01b6162e567228a45ad76e533c78de939820"
+    },
+    {
+      "path": "README.md",
+      "size": 10684,
+      "sha256": "67a8880413d3429ed30b5532618cf3937e16b44fbdd5e8609a02a2a040387957"
+    },
+    {
+      "path": "apply.bat",
+      "size": 456,
+      "sha256": "53d960deb2f3160cac5f217e346805412a089381ec7e1f1ec0df13b011305c9d"
+    },
+    {
+      "path": "assets/audio/ambient_hub.mp3",
+      "size": 97220,
+      "sha256": "1daf33ea458abf5ba6316085f9c6052ca8764f5b259b36cefa9fa3ba5954d527"
+    },
+    {
+      "path": "assets/audio/ambient_hub.ogg",
+      "size": 46489,
+      "sha256": "596bfafd04df2e173c973796bc2aefa98fd4c42086e7aca4750a1d650aa42bd6"
+    },
+    {
+      "path": "assets/audio/ambient_industrial.mp3",
+      "size": 97220,
+      "sha256": "60fc6fd4dc470520db74fe2a53e73d726c51a6df441135f4926617d8831788df"
+    },
+    {
+      "path": "assets/audio/ambient_industrial.ogg",
+      "size": 46902,
+      "sha256": "ca6afe5541c763f17e2ed5561dfcb37567a15dff068dade0e9d9d66fc7bb92a4"
+    },
+    {
+      "path": "assets/audio/ambient_outskirts.mp3",
+      "size": 97220,
+      "sha256": "bff1a5b0f894ad73c4bdd3090d1c86bc4538182970776b5e2ab01aadfe08c5b4"
+    },
+    {
+      "path": "assets/audio/ambient_outskirts.ogg",
+      "size": 46484,
+      "sha256": "0b39972bcf066a1bb7100199a101f832e034fd0fd7240147fa4b1b17e796e10d"
+    },
+    {
+      "path": "assets/audio/ambient_perimeter.mp3",
+      "size": 97220,
+      "sha256": "f3068633205be7d7ae27e2a6f81fa82535e1e185a228c1f11b7bfca6a73544e7"
+    },
+    {
+      "path": "assets/audio/ambient_perimeter.ogg",
+      "size": 46205,
+      "sha256": "03dd196d8be95ed4afb24814d67b8286974db956d664e980efccf8e9508d7e57"
+    },
+    {
+      "path": "assets/audio/ambient_server.mp3",
+      "size": 97220,
+      "sha256": "78ae199eec3cdb870b0fc5f3bc4b615562d9c37880e9a7f696fb5d8d814bb810"
+    },
+    {
+      "path": "assets/audio/ambient_server.ogg",
+      "size": 46829,
+      "sha256": "1730b8d99429c0b9751c53d57be5440fbf9b2a2272509731ff091735055e7930"
+    },
+    {
+      "path": "assets/audio/music_boss.mp3",
+      "size": 1025297,
+      "sha256": "70527f33899039951e451b1572beeee83cd7035981093ceb757364ef6090e044"
+    },
+    {
+      "path": "assets/audio/music_boss.ogg",
+      "size": 545959,
+      "sha256": "189cd3af11e2005179d5c44105d201c983f74d5b8da4af9037ea83fbce9a0390"
+    },
+    {
+      "path": "assets/audio/music_combat.mp3",
+      "size": 1025297,
+      "sha256": "3040aae6c9b548adc8d97d038ea5c5bb1b2fc97f0e688749103fb957090465af"
+    },
+    {
+      "path": "assets/audio/music_combat.ogg",
+      "size": 508448,
+      "sha256": "2e50008e110eb2785b26739819c3ce555a758920166237430c39aac0ffea4671"
+    },
+    {
+      "path": "assets/audio/music_hub.mp3",
+      "size": 1025297,
+      "sha256": "7be3f9cc0a0991e5948bdec2c01118a8cbb01edbab737d6ab7ab28eeb4b022a3"
+    },
+    {
+      "path": "assets/audio/music_hub.ogg",
+      "size": 407336,
+      "sha256": "1860ed2f4b68f75d8975cacca236a2981bb6b7c72b7f77f0bc79e821dffc689e"
+    },
+    {
+      "path": "assets/audio/score.json",
+      "size": 641,
+      "sha256": "6285083d4318f2b288a2cbd06d7d88450d0b1e26db45b462276694701239c896"
+    },
+    {
+      "path": "assets/audio/sfx_card.wav",
+      "size": 48552,
+      "sha256": "3629753ee9a6de8cf782bfac90f0b7f64b27cbaf88435de3d4428a0646fc84de"
+    },
+    {
+      "path": "assets/audio/sfx_crit.wav",
+      "size": 30912,
+      "sha256": "d48865bfdcb78fd7c1bf8c9745185dd1c68cbcc01919f1b0ca6590e59529e400"
+    },
+    {
+      "path": "assets/audio/sfx_cue.wav",
+      "size": 12392,
+      "sha256": "48d3f76cae8197b20e325a706e40614f087d4efbba0ddef320e010558eebc76c"
+    },
+    {
+      "path": "assets/audio/sfx_death.wav",
+      "size": 57372,
+      "sha256": "67f70a85db27281d3ab31995695106ab653fe6208d5e38f73961eceb96fc8c9a"
+    },
+    {
+      "path": "assets/audio/sfx_heal.wav",
+      "size": 30912,
+      "sha256": "ff0eb54b55fb12f44ea070e597d62970c959fda1ced9f3046e1f2f7fa3fb06a8"
+    },
+    {
+      "path": "assets/audio/sfx_hit.wav",
+      "size": 30912,
+      "sha256": "8de8d10d83a8ccd3711d8b957cb45ab8f2c47f046fddf9815f8e020c87bfddd7"
+    },
+    {
+      "path": "assets/audio/sfx_laser.wav",
+      "size": 30912,
+      "sha256": "bf04fc0028d150d4f1714727a0fd1b7bce6c320e5289122b295ac2e12c2f561c"
+    },
+    {
+      "path": "assets/audio/sfx_parry.wav",
+      "size": 44144,
+      "sha256": "123fdd521eb54f424a9ddb7ff11588bda9c63f44912699f34c324a14bbcc0a78"
+    },
+    {
+      "path": "assets/audio/sfx_playerDeath.wav",
+      "size": 75012,
+      "sha256": "719e193611c79a19b36a31d7d30d4610b49f676b8e486d82341c26568cee4049"
+    },
+    {
+      "path": "assets/audio/sfx_rocket.wav",
+      "size": 30912,
+      "sha256": "30e46de03c851b78ff7f7d38e8e69db342acd18dce73c8e0f7d721eef0cec424"
+    },
+    {
+      "path": "assets/audio/sfx_skill.wav",
+      "size": 30912,
+      "sha256": "33d2cf187ed1f54e49133bbcf765c8fc40de1663cdc0e2d31b3460d8629e4811"
+    },
+    {
+      "path": "assets/audio/sfx_ui.wav",
+      "size": 30912,
+      "sha256": "6fa1e5ca3dca9082644247df1277b45badcfa326a8a0be7299380e43961a1460"
+    },
+    {
+      "path": "assets/audio/sfx_ult.wav",
+      "size": 105884,
+      "sha256": "4efca95bacaaddf8cefa1b1f79d33d1d62ccba73e00b3655ac783687b1d520ad"
+    },
+    {
+      "path": "assets/audio/sfx_victory.wav",
+      "size": 149984,
+      "sha256": "7f10fed56f390b90109561c7bd1fa2647fdfbf411aff96fc37548645768bb77c"
+    },
+    {
+      "path": "assets/audio/sfx_warning.wav",
+      "size": 28268,
+      "sha256": "ec914d7a2d540e1ddb8ab9b18b95567cc60ddd4aabb11548586b48c789d539fb"
+    },
+    {
+      "path": "assets/backgrounds/city_far.png",
+      "size": 2242167,
+      "sha256": "73013d4f41ba06dd872d5bee7b11f8178fe017c9e782114c92e9ec6a573deb63"
+    },
+    {
+      "path": "assets/backgrounds/city_mid.png",
+      "size": 2220336,
+      "sha256": "38e5c45753987622e274123cf83bfbe1f75e9e5279ef3eab7130b91e23fe03f3"
+    },
+    {
+      "path": "assets/backgrounds/city_road.png",
+      "size": 831944,
+      "sha256": "58ddd5006d8a6d84ac80ea2ba51c3dfd24184bd4110095da4110abee89dce52c"
+    },
+    {
+      "path": "assets/backgrounds/hub_bg.png",
+      "size": 2606551,
+      "sha256": "314782074ec5d4e353c984a4a91d570a08a7d6adcb5d2eef8612ebafee75e22e"
+    },
+    {
+      "path": "assets/backgrounds/industrial_mid.png",
+      "size": 2430552,
+      "sha256": "5e668ed9ab480364390de30f7de15dc65816a26e7c63030443a759730e3be799"
+    },
+    {
+      "path": "assets/backgrounds/perimeter_mid.png",
+      "size": 2380325,
+      "sha256": "10f4a5d66e3375be99fa1619039c422aa2e9ad20ea02d866baa0efbe74487cbe"
+    },
+    {
+      "path": "assets/fx/effects.png",
+      "size": 2010735,
+      "sha256": "ff6b6ddf7cb47458958488af2561f743bb72bf14d89058cab66a6dc7bbc545ff"
+    },
+    {
+      "path": "assets/manifest.json",
+      "size": 22639,
+      "sha256": "c4c682da3d757533b96bf0f7dbb4df473a158e550d3f068067d5ab5633174094"
+    },
+    {
+      "path": "assets/source/3.0/boss.png",
+      "size": 1809466,
+      "sha256": "76d38a16365ac7c17f87e5388ec25132130d0c2d5202d61bf7e516c47399032b"
+    },
+    {
+      "path": "assets/source/3.0/dog.png",
+      "size": 1215088,
+      "sha256": "5bdb520ac446df8a83f52170a41b923e71a3a67a3059862c77fd0e3950b2f5cf"
+    },
+    {
+      "path": "assets/source/3.0/drone.png",
+      "size": 1326396,
+      "sha256": "31438cb8ee9006fcabd804faa9c477c287b117ad12d03fa7bc579c60f89ae714"
+    },
+    {
+      "path": "assets/source/3.0/ezio.png",
+      "size": 1285187,
+      "sha256": "32fa2d26aa8a353def7191c7868fd3fd2f985df882ab8cc4fbf32e8855f63dd3"
+    },
+    {
+      "path": "assets/source/3.0/gangster.png",
+      "size": 1214851,
+      "sha256": "72c59c70118e0523c84e1de24cb4bf53b9b4157ffb6205c6f60aad9f964bb30c"
+    },
+    {
+      "path": "assets/source/3.0/geralt.png",
+      "size": 1278488,
+      "sha256": "deb81ff08c7f5ff387bb4bed5189181bfbbc159dcac8f73059462a833f616c10"
+    },
+    {
+      "path": "assets/source/3.0/guard.png",
+      "size": 1093996,
+      "sha256": "5427c8deccfc5cd9399f27fbf543d9f10c137b31e86d6fde82ab15fac67aaab4"
+    },
+    {
+      "path": "assets/source/3.0/guts.png",
+      "size": 1408453,
+      "sha256": "b7aa491a1b5beed6b62cafe3c818b17cd99c90742135f957e231d055a8d5c05d"
+    },
+    {
+      "path": "assets/source/3.0/menu.png",
+      "size": 2525036,
+      "sha256": "4df3937071b2b775481af002d4ab5bc8b83ca50f390ab204165b7a82d8b03b3f"
+    },
+    {
+      "path": "assets/source/audio_2.0/music_boss.ogg",
+      "size": 584507,
+      "sha256": "fb50fba3292e46cf558335a59b253736d72f083ea18918061b11abfa7717ca63"
+    },
+    {
+      "path": "assets/source/audio_2.0/music_combat.ogg",
+      "size": 548245,
+      "sha256": "dff12985c506e4da28dc468b71cae6811a4da7e3504c659e8485341c06bbe360"
+    },
+    {
+      "path": "assets/source/audio_2.0/music_hub.ogg",
+      "size": 476148,
+      "sha256": "1deb7b8c88e19225b9adfab22502a6ed7553df452c1e139398eb23a96ccac492"
+    },
+    {
+      "path": "assets/sprites/boss.png",
+      "size": 2559275,
+      "sha256": "cbfe60544def5a6a92975c7e3e42d9709c1d839d6927f3d7f6eeea662da0164a"
+    },
+    {
+      "path": "assets/sprites/ezio.png",
+      "size": 1906885,
+      "sha256": "e77ddb3963133130fbe51df46dd8abcadbda79b5e071b4b7678a0d3a23ab4635"
+    },
+    {
+      "path": "assets/sprites/gangster.png",
+      "size": 1778235,
+      "sha256": "580c78e096f0c5ea1da0731d9ee5106ce2fa1d9d96e320bd71720a0614731519"
+    },
+    {
+      "path": "assets/sprites/geralt.png",
+      "size": 1865903,
+      "sha256": "afc244d09b3b6c04a665e46952dfdb7dc808819c22abc2aef758cf9eab912159"
+    },
+    {
+      "path": "assets/sprites/guard.png",
+      "size": 1555794,
+      "sha256": "29abffdb61c1c0c90ae87ac3022253474ad66dddeffdd47ce447a9b6b0b5d41f"
+    },
+    {
+      "path": "assets/sprites/guts.png",
+      "size": 2075042,
+      "sha256": "b2805f8ad5564f85a16cadc27f5cee0b7c98e502e3baf2e7149c16e45c4b6d45"
+    },
+    {
+      "path": "assets/sprites/layouts.json",
+      "size": 19713,
+      "sha256": "396add17033fcdd922029b5d9504b3a36a6e16fab7319a572e3f2a9d000c2b23"
+    },
+    {
+      "path": "assets/ui/icons.png",
+      "size": 2030882,
+      "sha256": "0ed6521512b053e8e0dfe62a3bcf983fe9e09334e5ada7c6c55a9943744f9e04"
+    },
+    {
+      "path": "assets/v3/backgrounds/city_far.webp",
+      "size": 169320,
+      "sha256": "57eb26740ab43bcd66dad33a558eca481dea9dfe8b9865d705f18101cedb71b6"
+    },
+    {
+      "path": "assets/v3/backgrounds/city_mid.webp",
+      "size": 307400,
+      "sha256": "bd29aa294cdfe92d02c7260baeaef60360e0f3bf4550db3f04a0283598030973"
+    },
+    {
+      "path": "assets/v3/backgrounds/city_road.webp",
+      "size": 99352,
+      "sha256": "214b28d4ff07e4dfc490d5192c60ee7fdfc520c43d2c1dd80de724d48e1bb450"
+    },
+    {
+      "path": "assets/v3/backgrounds/hub_bg.webp",
+      "size": 265556,
+      "sha256": "985fd5c39280b447c9b18f397fc48e191b255de2c022efa0852d864184ff17ac"
+    },
+    {
+      "path": "assets/v3/backgrounds/industrial_mid.webp",
+      "size": 335442,
+      "sha256": "6ee3d4fcd127c48ba41ec2ceeba248155e03208355d9c819406cb61f5e27a9a4"
+    },
+    {
+      "path": "assets/v3/backgrounds/menu.webp",
+      "size": 380694,
+      "sha256": "58e366572c85906c2c15a687b7ce0edfb1dba47b0f31dec69a108f94d87cc8e1"
+    },
+    {
+      "path": "assets/v3/backgrounds/perimeter_mid.webp",
+      "size": 257816,
+      "sha256": "23d4128f826a3c18beff570f564db1bfb849a1ff18ad04c1993aa623058a70ae"
+    },
+    {
+      "path": "assets/v3/layouts.json",
+      "size": 10455,
+      "sha256": "784f4c8927f1a1d4cf8ce66973ad3b532e6a3e47eefac44619d54c111341e3d6"
+    },
+    {
+      "path": "assets/v3/low/backgrounds/city_far.webp",
+      "size": 66256,
+      "sha256": "c1916ea98b1d3a822ce5eae0cd7189b9fade940c8212113b5ee24b3171bb7f49"
+    },
+    {
+      "path": "assets/v3/low/backgrounds/city_mid.webp",
+      "size": 142880,
+      "sha256": "e046333608a254329728e678b0771cad9ea0e4a11325a12c34df9a35972489b9"
+    },
+    {
+      "path": "assets/v3/low/backgrounds/city_road.webp",
+      "size": 44374,
+      "sha256": "36157d15b05d9cec2293775fdd7a6963528b6b0e3d9dff0931b70216a0f928b0"
+    },
+    {
+      "path": "assets/v3/low/backgrounds/hub_bg.webp",
+      "size": 106922,
+      "sha256": "620b42e9431b76b800f755ad815c2904304c71c5f63b4878993ad25003fab836"
+    },
+    {
+      "path": "assets/v3/low/backgrounds/industrial_mid.webp",
+      "size": 154826,
+      "sha256": "07ec7786792ab34e338c0179b5602a35068c6d68dd6e4c20bd6a395a9cd7d782"
+    },
+    {
+      "path": "assets/v3/low/backgrounds/perimeter_mid.webp",
+      "size": 111434,
+      "sha256": "1ed18505117ff3bd9f55fbf1eff10e5796234bcfd3b57543790b347d6b5f7b59"
+    },
+    {
+      "path": "assets/v3/low/sprites/boss.png",
+      "size": 182403,
+      "sha256": "3607d7f22b8a2b4471fde282aa66f7838f1b6d561783b943587402250efc2653"
+    },
+    {
+      "path": "assets/v3/low/sprites/dog.png",
+      "size": 150625,
+      "sha256": "279859ceb2dc94f429022bd784a5903b597ee74bf14a7476b52fe1a2d0c8a0b6"
+    },
+    {
+      "path": "assets/v3/low/sprites/drone.png",
+      "size": 273682,
+      "sha256": "df8fea1985f1993f42cdd8796e59000798bab76462819f9b38b8b27be8592f9f"
+    },
+    {
+      "path": "assets/v3/low/sprites/ezio.png",
+      "size": 155615,
+      "sha256": "dc0026fa10ab4e0e528c41e30a30cccde4b7425acacadff4a9ad45945ae76865"
+    },
+    {
+      "path": "assets/v3/low/sprites/gangster.png",
+      "size": 98807,
+      "sha256": "15e3b1e77d37c2c1e3f1282d6588b5e11124080c0aadc3e2d9beac203f13dfb5"
+    },
+    {
+      "path": "assets/v3/low/sprites/geralt.png",
+      "size": 98277,
+      "sha256": "7da33f581bd8785b0fc802932efa3cfab637f1d428ebd64fd9b39ed1b219e588"
+    },
+    {
+      "path": "assets/v3/low/sprites/guard.png",
+      "size": 246882,
+      "sha256": "cb24b3e4d7831c189fd069c4bb26b6c7395c4c1937c3e5d124edb8058fa8980e"
+    },
+    {
+      "path": "assets/v3/low/sprites/guts.png",
+      "size": 90839,
+      "sha256": "a5710bb8db6afd05992c9079a57e98b7be21fb692708f2eff60d91ac7a317e72"
+    },
+    {
+      "path": "assets/v3/portraits/boss.png",
+      "size": 209214,
+      "sha256": "843174f44796366ad4ff94f901c8d8e8c29b05325ac034055dda69ff6bd39c25"
+    },
+    {
+      "path": "assets/v3/portraits/dog.png",
+      "size": 103556,
+      "sha256": "9a3d9c6c1f2dcd2d34223fc5236f61049474c99e0028c97fde66d46b5b2c2687"
+    },
+    {
+      "path": "assets/v3/portraits/drone.png",
+      "size": 117609,
+      "sha256": "400f525ef42ba3a25c6924ca2b5957de3cc18ae67b1d1503d67fcce84744affe"
+    },
+    {
+      "path": "assets/v3/portraits/ezio.png",
+      "size": 108800,
+      "sha256": "4ed09d39050f1a84281e367b5fa044f95f7e3ae45e32e879f36de2f40858bd93"
+    },
+    {
+      "path": "assets/v3/portraits/gangster.png",
+      "size": 127882,
+      "sha256": "4e1ecd0572b571235bd8b3ad1679bab82ee6da6548b0fc8258331a31f797fde0"
+    },
+    {
+      "path": "assets/v3/portraits/geralt.png",
+      "size": 137044,
+      "sha256": "97cbb790e38ffbbba94df2eb7f2656613e54e9fb167dcd834a2d96a5611402f8"
+    },
+    {
+      "path": "assets/v3/portraits/guard.png",
+      "size": 115056,
+      "sha256": "92b3295e2c133d61f39643843602eaa3528ab1c471a3bace4d7b9ae6df5b303a"
+    },
+    {
+      "path": "assets/v3/portraits/guts.png",
+      "size": 149360,
+      "sha256": "74f0e41863ec7c3f588f963a6697b62a5b09b4f263147540dfca934862f4a916"
+    },
+    {
+      "path": "assets/v3/sprites/boss.png",
+      "size": 392422,
+      "sha256": "89f3c75cd95cee3514a407002634d073b864d8997f2f7c9b7c0441e1ff9115ef"
+    },
+    {
+      "path": "assets/v3/sprites/dog.png",
+      "size": 324964,
+      "sha256": "04dff92ea0e2eb12c17f34e4c1061252e21a0ec0c78ffc8bfa46d4afe438fc45"
+    },
+    {
+      "path": "assets/v3/sprites/drone.png",
+      "size": 593196,
+      "sha256": "2acfbca73aaf2665fe4b626da0f1ce69741c0af8e5e3199c79b6dc69e3bd0a5d"
+    },
+    {
+      "path": "assets/v3/sprites/ezio.png",
+      "size": 332058,
+      "sha256": "6e6664ef155ddae1154c64400664da7cc88fedef2b2982e98a34776085f2aa05"
+    },
+    {
+      "path": "assets/v3/sprites/gangster.png",
+      "size": 211496,
+      "sha256": "a1d2adf6eda109c95e28636c42fc31a56f1492aa99b71ba08318e3bc5da78df2"
+    },
+    {
+      "path": "assets/v3/sprites/geralt.png",
+      "size": 207452,
+      "sha256": "45a6673e8ddffe7e61cfce28f25954873cf7f015172451bd187c5b4dfdaa0e4e"
+    },
+    {
+      "path": "assets/v3/sprites/guard.png",
+      "size": 533392,
+      "sha256": "379f05c5dc5dd2c8439355264878392a11bc7fc2f6eb2a4f15e638736c7d08a9"
+    },
+    {
+      "path": "assets/v3/sprites/guts.png",
+      "size": 193051,
+      "sha256": "913ab3e2f98a019aa3a0e06246fc38cf9270e31866b0a6f1986c859cc46e3bed"
+    },
+    {
+      "path": "assets/v3/ui/attack.svg",
+      "size": 222,
+      "sha256": "887bed7a1f9f127680131d15fb5605a279c1a3154f991387c92ac6910589ab70"
+    },
+    {
+      "path": "assets/v3/ui/build.svg",
+      "size": 251,
+      "sha256": "04b9fa96f06e4d1249fe9848dc41a55a517097c71d480e0c9a42af17f6dff3a4"
+    },
+    {
+      "path": "assets/v3/ui/credits.svg",
+      "size": 230,
+      "sha256": "aac1d0661ecf34867e5e30aa4549a68baa7d0dd1fbf1681e95658c23eb39de4f"
+    },
+    {
+      "path": "assets/v3/ui/crit.svg",
+      "size": 268,
+      "sha256": "afec08d31f820d5fb432496f4d7efd09f019e4e642077a3d8d66249454f37ff4"
+    },
+    {
+      "path": "assets/v3/ui/defense.svg",
+      "size": 246,
+      "sha256": "6b4c5787d1acd7bbf440ddf332f51cc955122bc116fb5f5c4a6b56b3c9858c42"
+    },
+    {
+      "path": "assets/v3/ui/ezio_q.svg",
+      "size": 257,
+      "sha256": "884adb5ec4be51139c13c9e6bc3ec37cd3cdb84b876ca4372338ce3842ad23c5"
+    },
+    {
+      "path": "assets/v3/ui/ezio_ult.svg",
+      "size": 247,
+      "sha256": "47ca5bdaca496dfa456569f05e6f22df63f3386c8ac6839796a1f3ec7a11c66e"
+    },
+    {
+      "path": "assets/v3/ui/ezio_w.svg",
+      "size": 248,
+      "sha256": "c019f47be33e9235c2fc06da28d6b15771c158d1b2d60356e8cd4ec8ab52a8e9"
+    },
+    {
+      "path": "assets/v3/ui/geralt_q.svg",
+      "size": 271,
+      "sha256": "aa6b18ade22f13327b66ba5de6f7309bf27882ec5b4c0825ea34745a5ece528d"
+    },
+    {
+      "path": "assets/v3/ui/geralt_ult.svg",
+      "size": 262,
+      "sha256": "cde64c56c5f2d6078607d005dda1e093b532b2b111a2d280598fa05000104741"
+    },
+    {
+      "path": "assets/v3/ui/geralt_w.svg",
+      "size": 246,
+      "sha256": "ffb8b0df809604a108dbbe0a48f218852de0320d7984239bd39b68ec8ac5abea"
+    },
+    {
+      "path": "assets/v3/ui/guts_q.svg",
+      "size": 234,
+      "sha256": "dc89ba8a58f109f30ac963c30a7ec5e35bb220e1d4f8e0191594ae707cb1a927"
+    },
+    {
+      "path": "assets/v3/ui/guts_ult.svg",
+      "size": 230,
+      "sha256": "7cd0669a249da766b5b9dfd1c1073baedf84b9c5ce420c20dafdadf47a251019"
+    },
+    {
+      "path": "assets/v3/ui/guts_w.svg",
+      "size": 240,
+      "sha256": "8eda263a0bafdf3c3b2bff4d545972ecec90512d3a094138532fa0575c954d4e"
+    },
+    {
+      "path": "assets/v3/ui/hp.svg",
+      "size": 247,
+      "sha256": "e017bf6d2ea66711f5b918a64e3575e8432309c3e8064e30097ca5421f376ea7"
+    },
+    {
+      "path": "assets/v3/ui/inject.svg",
+      "size": 248,
+      "sha256": "2f389b057779a7340c669692716146945e2a3c7f51df4b88df4de85bfd705268"
+    },
+    {
+      "path": "assets/v3/ui/parry.svg",
+      "size": 246,
+      "sha256": "b04712f30bb92077a35a09ac299d43f5b2d57bf8e22467a9ad3837567362e3f6"
+    },
+    {
+      "path": "docs/AUDIT.md",
+      "size": 2763,
+      "sha256": "8fc20c0aa10fc1c0b83d98e793863fe6389f2f14a7df312121d93ecaf3d57c4e"
+    },
+    {
+      "path": "docs/BALANCE.md",
+      "size": 4937,
+      "sha256": "2d22a088b0e56bf6389ca27e023a7263baea0b2311b5eb8d7ff728df43020de3"
+    },
+    {
+      "path": "docs/DESIGN_STATUS.md",
+      "size": 1850,
+      "sha256": "f3c89f0bb69c7d649f33bb9f19a4f0d42e97424b32e671b8550a0f92d2807b30"
+    },
+    {
+      "path": "docs/GAME_BIBLE.md",
+      "size": 15210,
+      "sha256": "1f8a2766f8a6c0124d57b51ddcecbdb36010147f518985960bf627da28f60fde"
+    },
+    {
+      "path": "docs/GAME_DESIGN.md",
+      "size": 22002,
+      "sha256": "19c777c3a454734b83a78eff9926be791401554b63adb4f03e7af19d3f3636ff"
+    },
+    {
+      "path": "docs/ORIGINAL_MANIFEST.json",
+      "size": 1444,
+      "sha256": "22b9f6fa3bab9fbe5057869fa99124e6ac92c2de864f95b6ed4d7bbbffc7d8cb"
+    },
+    {
+      "path": "docs/RELEASE_3.0.md",
+      "size": 7586,
+      "sha256": "b7e9ce234213c21dbed900e7019a7cd76a4c59ad589d0d02cf31334f0c7ef054"
+    },
+    {
+      "path": "docs/VERIFICATION.md",
+      "size": 10640,
+      "sha256": "4285e67321c06bbebed9989a8568f4a35e9414759b35e8628037945380dfbbe0"
+    },
+    {
+      "path": "docs/archive/2.0/AUDIT.md",
+      "size": 3483,
+      "sha256": "58691661aa8074d30a87fbb271dce7c1eceb5b34c777d40bfede36849b9f72fd"
+    },
+    {
+      "path": "docs/archive/2.0/DESIGN_STATUS.md",
+      "size": 23491,
+      "sha256": "a7862bc683a3007bbb83cc929152657f995c10ec7da2af66c472059f7c47fa19"
+    },
+    {
+      "path": "docs/archive/2.0/VERIFICATION.md",
+      "size": 5226,
+      "sha256": "212785502e8d2cb2cf5ed79a9f7470cde785a6b1c44b5998b10c36f3e78b4fc3"
+    },
+    {
+      "path": "docs/archive/AUDIT_1.1.0.md",
+      "size": 18251,
+      "sha256": "1ae6ea8fc4c6600191769ed7ca1360010c93f92531f8074cab1b180847f97369"
+    },
+    {
+      "path": "docs/archive/AUDIT_1.2.0.md",
+      "size": 6986,
+      "sha256": "44ec5897a4f0d35678e09a31861fefec16f1193bf53a5768deb70fd2be2181e6"
+    },
+    {
+      "path": "docs/archive/DESIGN_STATUS_1.2.0.md",
+      "size": 20901,
+      "sha256": "43b3bc87b80ed8da0f0c896b0acd60144b56433ef06a511445d68b4a9e279a80"
+    },
+    {
+      "path": "docs/archive/VERIFICATION_1.1.0.md",
+      "size": 4405,
+      "sha256": "f62be9525f1a586d7dfc47c3bf665d1e156733767c01b4e216745a76d64794ac"
+    },
+    {
+      "path": "docs/archive/VERIFICATION_1.2.0.md",
+      "size": 3838,
+      "sha256": "68973f7077d76dbddeda17eccb562919643c024709a95b64dd68d8b0bc911dd0"
+    },
+    {
+      "path": "docs/archive/browser-report_1.1.0.json",
+      "size": 2196,
+      "sha256": "1d5ba772f087610cfbe35924f0e5a8bb7b15fea18b6246e0225f7ab6ef9e1a53"
+    },
+    {
+      "path": "docs/archive/browser-report_1.2.0.json",
+      "size": 2488,
+      "sha256": "e08974b42fe5cccedae35589fed165b111b25674cce2f2025314746afe7d515e"
+    },
+    {
+      "path": "docs/art/RELEASE_2.0.md",
+      "size": 8099,
+      "sha256": "ec943a9a8cc75ba25a698dc5a5ff701c39c42967003cea9ef4447f4bb3a9a7f7"
+    },
+    {
+      "path": "docs/art/RELEASE_3.0.md",
+      "size": 11209,
+      "sha256": "d238754a92a81fe16bb9e488c967318e9a12c24116a909ccebab61aff227f38d"
+    },
+    {
+      "path": "docs/art/image_prompts.json",
+      "size": 21197,
+      "sha256": "28ad8b46d1f92672ce5aae3bc7b4ce3ad5d7a27b909b65ee86eda2596bfc966e"
+    },
+    {
+      "path": "docs/art/image_prompts_3.0.json",
+      "size": 14093,
+      "sha256": "7506bdc647e19c4e9b98a006e1fe7716dd48f6a6995325453821056e37183635"
+    },
+    {
+      "path": "docs/art/reference_A.png",
+      "size": 2393839,
+      "sha256": "a5bbbbfce0b4d98fce3210846d6d79f111925a982db0daae0b23cbbbbee7127c"
+    },
+    {
+      "path": "docs/art/source_anchors_3.0.json",
+      "size": 358,
+      "sha256": "62b9576cf7d78651c5d6c06b1ad2506517976520702b57a8c781839119958794"
+    },
+    {
+      "path": "docs/browser-report.json",
+      "size": 2472,
+      "sha256": "4512940d9764a44f6a064546bf43c76d5b8089a0365b041ad0ea01d7fa41546d"
+    },
+    {
+      "path": "docs/development/DECISIONS.md",
+      "size": 3493,
+      "sha256": "ecc11bb85ba19f93982eb79e41b06faa37a350facfc6400e890c2acd1b6c3437"
+    },
+    {
+      "path": "docs/development/NEXT.md",
+      "size": 3158,
+      "sha256": "9562842d963653b9eb493f1e00f550d4a0153826f6623d897f02b95db70d4982"
+    },
+    {
+      "path": "docs/development/PIPELINE.md",
+      "size": 4322,
+      "sha256": "1f02672987668cc221de0b6aae0b2fcedf3e750f1cce2db03123c4492801435a"
+    },
+    {
+      "path": "docs/development/REVIEW_STATUS.md",
+      "size": 22368,
+      "sha256": "25309f0ee5fc09668875199f4c4d925af2486cee4c3c8792317a011fdd6ad0f2"
+    },
+    {
+      "path": "docs/development/balance_snapshot.json",
+      "size": 17920,
+      "sha256": "a5ec92136de225ad6948f6d1d4ffdccaead5bd0548fd6748242a76c5df536121"
+    },
+    {
+      "path": "docs/development/review_status.json",
+      "size": 19631,
+      "sha256": "bbfeb163a4d162ba610640013878ec300f9b4b9f02f151b47c733d8a80f48cf2"
+    },
+    {
+      "path": "docs/presentation-report.json",
+      "size": 661,
+      "sha256": "60da9a062351f02ece3f6d530ecf82caf1b73d50a257602ab78b79a1fec9360a"
+    },
+    {
+      "path": "docs/reference/GDD_v5.1_and_BIBLE_v6.1.txt",
+      "size": 17789,
+      "sha256": "99aa5eb06dccb4363ff07aac4a832bb292485685052610a3025d1e809df89af6"
+    },
+    {
+      "path": "docs/reference/ORIGINAL_CANON_SHA256.txt",
+      "size": 94,
+      "sha256": "6ae703d36ddde95455f0b739396deb146e72abf16f83924d4b1c495392856b52"
+    },
+    {
+      "path": "docs/reviews/Riftblade_Zero_Review.md",
+      "size": 125162,
+      "sha256": "a7128f70e772aa4f8647a0b88c65b189fdbb0e674fdf6525effdc156eb4eb903"
+    },
+    {
+      "path": "docs/reviews/Riftblade_Zero_Visual_Review.md",
+      "size": 65497,
+      "sha256": "e8e84b9bcf375653323bc3b7ce07b1af92621306a87ada3b84befdbd77f79797"
+    },
+    {
+      "path": "docs/reviews/findings.json",
+      "size": 38141,
+      "sha256": "dc7fdb1106d6139b88195e6b4dadc2bd9bfe68482a57a3903632d25c3ba74b2e"
+    },
+    {
+      "path": "docs/reviews/tasks.json",
+      "size": 7514,
+      "sha256": "764d24e9b8de632f938eb712113cc105fcd1ecc3a43f5397d7d711e4261e38bc"
+    },
+    {
+      "path": "index.html",
+      "size": 2667,
+      "sha256": "2e64d37393daca6d0c78c779545a7e30c3aad09d29e9b364c199c775ed6503a5"
+    },
+    {
+      "path": "js/data.js",
+      "size": 12685,
+      "sha256": "4e4b4ad9a609e67b82abf092ebfcb8145a75ce615e98293b2c7a0723f1a910ce"
+    },
+    {
+      "path": "js/entities/Enemy.js",
+      "size": 5597,
+      "sha256": "610774d67648449157745e1f0b455cb08883e3f5fb82e74a2404826d0ff92062"
+    },
+    {
+      "path": "js/entities/Laser.js",
+      "size": 1869,
+      "sha256": "8cddb32642a2debf04c909dbfccbaa9927316fc6dfd4653bf5e5576a9e09ce24"
+    },
+    {
+      "path": "js/entities/Missile.js",
+      "size": 918,
+      "sha256": "6ca45555508796ba5ce7b70f94abb9e90ee2419d8ed3ae9d045c7cbd333f0cf0"
+    },
+    {
+      "path": "js/entities/Player.js",
+      "size": 3906,
+      "sha256": "51afaeb6a8d5eb0ee17bb706a106a5512a7eb79d3fe2d44361eb41d1acc85d9c"
+    },
+    {
+      "path": "js/main.js",
+      "size": 528,
+      "sha256": "d98e7a69ee8af465e315ac07a96889ee08b447302e1a27169697d7465dab729e"
+    },
+    {
+      "path": "js/scenes/AssetsScene.js",
+      "size": 2017,
+      "sha256": "e9c47bf9ec9e84235a2bad33e36b7bd160efdc88d6c4a1c3bac80a5174625182"
+    },
+    {
+      "path": "js/scenes/BattleScene.js",
+      "size": 43634,
+      "sha256": "80b0f8915e848e4e7bbd1f3fd723f62042c7e32ff7ce429e3fc978dfb80d6491"
+    },
+    {
+      "path": "js/scenes/BootScene.js",
+      "size": 1092,
+      "sha256": "7f752b6cd1d8d32945e505e83f0fd9d78a3007f0a33f07bbf6136778704b561c"
+    },
+    {
+      "path": "js/scenes/HubScene.js",
+      "size": 12181,
+      "sha256": "2984aeb42806fb4c377cd406d67fc014c0edb50d9f28287b45e0e45e08401bba"
+    },
+    {
+      "path": "js/scenes/LevelScene.js",
+      "size": 2673,
+      "sha256": "c3b52174c7cd9fed1b349784577c5647e90d87a933993789366c977c54e00df4"
+    },
+    {
+      "path": "js/scenes/MenuScene.js",
+      "size": 2109,
+      "sha256": "0facfb62808422341ae3254b00206f37dd6271f7c7d6db44a8cd77f77b20386e"
+    },
+    {
+      "path": "js/systems/Art.js",
+      "size": 3520,
+      "sha256": "e288b6bf5da35670109089003779e6985829621184f847cf59882f56296ab36f"
+    },
+    {
+      "path": "js/systems/Combat.js",
+      "size": 3967,
+      "sha256": "b91e20bae7681f77f67bd662c8a585b0e5367d7ec36228da7abd5f510ff1b213"
+    },
+    {
+      "path": "js/systems/Music.js",
+      "size": 1718,
+      "sha256": "b2c819dd3b84a39e64319661504f4cd7cf13bc011d6bdd479a0af80ef6710676"
+    },
+    {
+      "path": "js/systems/SFX.js",
+      "size": 1302,
+      "sha256": "19305621fb16faa3f71a9c2ddd976fef6aab50c5cd24ad47dd019878a3d2d408"
+    },
+    {
+      "path": "js/systems/Save.js",
+      "size": 8940,
+      "sha256": "c3fd163ceabb673747f2d5fda5e8c99aa71053c6c0ba622fd8bd5b86a33a4641"
+    },
+    {
+      "path": "js/systems/Shell.js",
+      "size": 10394,
+      "sha256": "054fe78bf4053ae6a41fb1e4125c6c0e393ab142ac7aa22198024749ab626c38"
+    },
+    {
+      "path": "js/systems/Story.js",
+      "size": 4401,
+      "sha256": "097838d0bbda36a941eacbec9050b1e87da309e66177a691e07463560099119a"
+    },
+    {
+      "path": "js/systems/WorldArt.js",
+      "size": 2987,
+      "sha256": "c0d9ea98358f1a3a715c56c9e8e0685e72439f40440a8096f004cb6838c99a21"
+    },
+    {
+      "path": "js/textures.js",
+      "size": 5336,
+      "sha256": "84a0c8d5b559f884d51f8ed214129c5e2a30b188f1cc4c09b45717715afd9282"
+    },
+    {
+      "path": "js/ui/UI.js",
+      "size": 3984,
+      "sha256": "1fafce7b725a81112dea6c26ef2a4b6da43a01c7873b54ff1826a6d31163dca7"
+    },
+    {
+      "path": "package.json",
+      "size": 511,
+      "sha256": "4f883caac3270029d0c6d5483c69963adf2e977a8a929daeed53832b59d44ee5"
+    },
+    {
+      "path": "patch.txt",
+      "size": 2142282,
+      "sha256": "0576fd46b030bc50f40af17b058df89971d48740c81e3c099f0800c898a50aeb"
+    },
+    {
+      "path": "start.bat",
+      "size": 919,
+      "sha256": "f1495022191dff5580e0da81c802b87b78a7516b27c16b955ae99d5ca5ed09e9"
+    },
+    {
+      "path": "start.py",
+      "size": 2278,
+      "sha256": "a7580d7d7faff3c492eef7b5815e4524587faf062b32a8108971554677982904"
+    },
+    {
+      "path": "styles.css",
+      "size": 19870,
+      "sha256": "34ffe543e051fb6271cad81870f8bc43441e6b935e0ec1effef4b40c4f75c5e3"
+    },
+    {
+      "path": "test-results/art-packing.json",
+      "size": 2533,
+      "sha256": "1f43664a2bc0d44b9e1edbc859676bbe45abb898204655c8d1e9f68b06aadc27"
+    },
+    {
+      "path": "test-results/audio-3.0.json",
+      "size": 451,
+      "sha256": "2dcb284254fb88f5922c88c30903547c08b68c4ef16316dbf5abcc102debdea4"
+    },
+    {
+      "path": "test-results/endless.json",
+      "size": 4442,
+      "sha256": "c760f42385a714b0756355eb9ac363e692bca3eb84fd080543aaebefaf77a81d"
+    },
+    {
+      "path": "test-results/gameplay-before-art.json",
+      "size": 35806,
+      "sha256": "20cd40e637a254569ca95decc7841742d83d9c34f16176287ee95083f006d3d0"
+    },
+    {
+      "path": "test-results/gameplay.json",
+      "size": 44011,
+      "sha256": "09d09c6517fa91af006b95e7844c11114cd0abdd536c0f793143c8676223f9c4"
+    },
+    {
+      "path": "test-results/launcher.txt",
+      "size": 101,
+      "sha256": "5ba5a02ebc7053cba2faca970d61d791e9f5703e3a0f1337c420a93b51018c56"
+    },
+    {
+      "path": "test-results/regression.json",
+      "size": 5643,
+      "sha256": "9bbaea77f10ff86a880cbb6e3e0186100d2de688dd06d35d9223b8a4d7e48bf9"
+    },
+    {
+      "path": "test-results/scene-inspection.json",
+      "size": 321,
+      "sha256": "7fcb9f31e9046b76addb68738a1924a8c5a470e9443b7a8af7287a47c63a1c87"
+    },
+    {
+      "path": "test-results/unit.txt",
+      "size": 1473,
+      "sha256": "80293919b4bf8f0c4ea2a0510b566d3c5f5411d11f656ce3b7db9b1476f83203"
+    },
+    {
+      "path": "tests/archive/browser.test.cjs.txt",
+      "size": 10891,
+      "sha256": "5188a890eec5c0bfa536a7f9a272c26ea07a9343308bad7822a8a424bc9f4f62"
+    },
+    {
+      "path": "tests/archive/core.test.cjs.txt",
+      "size": 5473,
+      "sha256": "a6d56891406fa6ea9324f39b1c3e5c71de3c44aadf5a822f6cc89d9ff47737b5"
+    },
+    {
+      "path": "tests/archive/docs-browser.test.cjs.txt",
+      "size": 3695,
+      "sha256": "c15c3c7d18dae8b930d5085f6cf6eb55cb14d39aa392a9c72990e56c836a795d"
+    },
+    {
+      "path": "tests/archive/presentation.test.cjs.txt",
+      "size": 6239,
+      "sha256": "72f0547ad42f6a3a1b70bc473746766ddac5c6d53db57d9884d8e7fffc11c9f9"
+    },
+    {
+      "path": "tests/core.test.cjs",
+      "size": 7033,
+      "sha256": "792fbc2b6a99d045540a3e1cd47b3884e3e0cb8cfdb1aedf8b187123d816a83d"
+    },
+    {
+      "path": "tests/endless.cjs",
+      "size": 2889,
+      "sha256": "32fbd84786fd10c9cd9d3d1d9ba340be439730b4ad1a73d4012627775e0341b9"
+    },
+    {
+      "path": "tests/gameplay.cjs",
+      "size": 11451,
+      "sha256": "465d4140d7c26afda76ddb548d912ea00eb6c42ae6b050b83cdb6508871bf051"
+    },
+    {
+      "path": "tests/lib/browser.cjs",
+      "size": 1922,
+      "sha256": "f24dc474f8012a582be7a11f01e30c6f626b230a6db0c9454352add4dc8ca8ce"
+    },
+    {
+      "path": "tests/lib/strategy.cjs",
+      "size": 3201,
+      "sha256": "610d52358df6fa3625a90b23ee7676d2738e9b30c7b2635e2e40bb68103ca5c5"
+    },
+    {
+      "path": "tests/regression.cjs",
+      "size": 14036,
+      "sha256": "efea3033c42d0e27c2c40c1e6ab97d50f9ed849435e7b2b0af8a37acd60f5fd9"
+    },
+    {
+      "path": "tests/test_launcher.py",
+      "size": 2306,
+      "sha256": "09a32da43b26d7c7dc5ded9d6d3f3fa86fa66f649eb06fa1a7244e156fa9cace"
+    },
+    {
+      "path": "tools/apply_patch.ps1",
+      "size": 2053,
+      "sha256": "516a8c46f1693ba100a64c93b0bf12c41ff3b025253b0efe0cdfb0cc07e0e704"
+    },
+    {
+      "path": "tools/art/inspect_assets.cjs",
+      "size": 2509,
+      "sha256": "e8b2057ffdfa0398c4341f4532ea0b35274b2103b4e1491dada8312e1b44c72a"
+    },
+    {
+      "path": "tools/build_art.cjs",
+      "size": 6316,
+      "sha256": "0bd413861fe2b838d6dde23fbd9eaff3660d34b8126860c28e574a571f5d5bf2"
+    },
+    {
+      "path": "tools/build_ui.cjs",
+      "size": 2309,
+      "sha256": "cbf89b2cdd56286150bdc5066472d98e5e976f944f543752a991b706d61c118d"
+    },
+    {
+      "path": "tools/compose_audio.py",
+      "size": 6275,
+      "sha256": "1879847dc87e7e6ec38f85efa60d00df4aad7b23834144dac4071f2e329f239b"
+    },
+    {
+      "path": "tools/package_release.py",
+      "size": 2992,
+      "sha256": "810befca6a4f39a3741598c3e5ccc9662f84f1a032a01d3e4b130d590b35e683"
+    },
+    {
+      "path": "tools/polish_audio.py",
+      "size": 3620,
+      "sha256": "9ba8519667db4e007ac0d26ae516053bf9ebf923e9d577340dc08902af72e0b1"
+    },
+    {
+      "path": "tools/update_docs.cjs",
+      "size": 3070,
+      "sha256": "0d19ffa53d0ba18eb73d31448c52da502be8f3f481ca368e42844695d5ff6fed"
+    },
+    {
+      "path": "tools/verify_release.py",
+      "size": 547,
+      "sha256": "83f8ed9989e8c5e699c9fb37c5f6356f8a9395608e1282ca39d263eb5e69e8ee"
+    },
+    {
+      "path": "vendor/PHASER_LICENSE.txt",
+      "size": 1099,
+      "sha256": "7daf539dfe294d96c756418f4206aca95a282a7040137662ba4b72840eaf1e08"
+    },
+    {
+      "path": "vendor/phaser.min.js",
+      "size": 1167282,
+      "sha256": "3c27e64915c56b99d8c4f67664ca5924ccce8a60a234a221b74fd330748dae56"
+    }
+  ]
+}

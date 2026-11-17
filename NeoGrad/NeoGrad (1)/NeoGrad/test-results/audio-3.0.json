@@ -1,0 +1,20 @@
+{
+  "hub": {
+    "input_I": "-13.73",
+    "output_I": "-15.94",
+    "output_TP": "-2.79",
+    "source": "assets/source/audio_2.0/music_hub.ogg"
+  },
+  "combat": {
+    "input_I": "-16.47",
+    "output_I": "-16.34",
+    "output_TP": "-1.96",
+    "source": "assets/source/audio_2.0/music_combat.ogg"
+  },
+  "boss": {
+    "input_I": "-15.89",
+    "output_I": "-16.18",
+    "output_TP": "-1.56",
+    "source": "assets/source/audio_2.0/music_boss.ogg"
+  }
+}

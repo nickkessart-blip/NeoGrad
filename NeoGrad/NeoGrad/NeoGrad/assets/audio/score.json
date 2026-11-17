@@ -1,0 +1,14 @@
+{
+  "title": "Neograd: Mirage Signals",
+  "composer": "Original procedural score for Riftblade: Zero",
+  "bpm": 120,
+  "sample_rate": 22050,
+  "bars_per_loop": 32,
+  "loop_seconds": 64.0,
+  "tracks": [
+    "music_hub",
+    "music_combat",
+    "music_boss"
+  ],
+  "sfx_count": 12
+}

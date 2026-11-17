@@ -1,0 +1,143 @@
+{
+  "version": "2.0.0",
+  "pngCount": 14,
+  "actorSheets": 6,
+  "actorFrames": 96,
+  "icons": 16,
+  "vfxFrames": 16,
+  "music": [
+    {
+      "file": "assets/audio/music_hub.ogg",
+      "seconds": 64,
+      "sampleRate": "22050",
+      "channels": 2
+    },
+    {
+      "file": "assets/audio/music_combat.ogg",
+      "seconds": 64,
+      "sampleRate": "22050",
+      "channels": 2
+    },
+    {
+      "file": "assets/audio/music_boss.ogg",
+      "seconds": 64,
+      "sampleRate": "22050",
+      "channels": 2
+    }
+  ],
+  "soundEffects": 12,
+  "images": [
+    {
+      "file": "assets/sprites/boss.png",
+      "width": 1254,
+      "height": 1254,
+      "alpha": true,
+      "bytes": 2559275,
+      "sha256": "cbfe60544def5a6a92975c7e3e42d9709c1d839d6927f3d7f6eeea662da0164a"
+    },
+    {
+      "file": "assets/sprites/ezio.png",
+      "width": 1254,
+      "height": 1254,
+      "alpha": true,
+      "bytes": 1906885,
+      "sha256": "e77ddb3963133130fbe51df46dd8abcadbda79b5e071b4b7678a0d3a23ab4635"
+    },
+    {
+      "file": "assets/sprites/gangster.png",
+      "width": 1254,
+      "height": 1254,
+      "alpha": true,
+      "bytes": 1778235,
+      "sha256": "580c78e096f0c5ea1da0731d9ee5106ce2fa1d9d96e320bd71720a0614731519"
+    },
+    {
+      "file": "assets/sprites/geralt.png",
+      "width": 1254,
+      "height": 1254,
+      "alpha": true,
+      "bytes": 1865903,
+      "sha256": "afc244d09b3b6c04a665e46952dfdb7dc808819c22abc2aef758cf9eab912159"
+    },
+    {
+      "file": "assets/sprites/guard.png",
+      "width": 1254,
+      "height": 1254,
+      "alpha": true,
+      "bytes": 1555794,
+      "sha256": "29abffdb61c1c0c90ae87ac3022253474ad66dddeffdd47ce447a9b6b0b5d41f"
+    },
+    {
+      "file": "assets/sprites/guts.png",
+      "width": 1254,
+      "height": 1254,
+      "alpha": true,
+      "bytes": 2075042,
+      "sha256": "b2805f8ad5564f85a16cadc27f5cee0b7c98e502e3baf2e7149c16e45c4b6d45"
+    },
+    {
+      "file": "assets/backgrounds/city_far.png",
+      "width": 1672,
+      "height": 941,
+      "alpha": false,
+      "bytes": 2242167,
+      "sha256": "73013d4f41ba06dd872d5bee7b11f8178fe017c9e782114c92e9ec6a573deb63"
+    },
+    {
+      "file": "assets/backgrounds/city_mid.png",
+      "width": 1672,
+      "height": 941,
+      "alpha": true,
+      "bytes": 2220336,
+      "sha256": "38e5c45753987622e274123cf83bfbe1f75e9e5279ef3eab7130b91e23fe03f3"
+    },
+    {
+      "file": "assets/backgrounds/city_road.png",
+      "width": 1672,
+      "height": 941,
+      "alpha": true,
+      "bytes": 831944,
+      "sha256": "58ddd5006d8a6d84ac80ea2ba51c3dfd24184bd4110095da4110abee89dce52c"
+    },
+    {
+      "file": "assets/backgrounds/hub_bg.png",
+      "width": 1672,
+      "height": 941,
+      "alpha": false,
+      "bytes": 2606551,
+      "sha256": "314782074ec5d4e353c984a4a91d570a08a7d6adcb5d2eef8612ebafee75e22e"
+    },
+    {
+      "file": "assets/backgrounds/industrial_mid.png",
+      "width": 1672,
+      "height": 941,
+      "alpha": true,
+      "bytes": 2430552,
+      "sha256": "5e668ed9ab480364390de30f7de15dc65816a26e7c63030443a759730e3be799"
+    },
+    {
+      "file": "assets/backgrounds/perimeter_mid.png",
+      "width": 1672,
+      "height": 941,
+      "alpha": true,
+      "bytes": 2380325,
+      "sha256": "10f4a5d66e3375be99fa1619039c422aa2e9ad20ea02d866baa0efbe74487cbe"
+    },
+    {
+      "file": "assets/ui/icons.png",
+      "width": 1254,
+      "height": 1254,
+      "alpha": true,
+      "bytes": 2030882,
+      "sha256": "0ed6521512b053e8e0dfe62a3bcf983fe9e09334e5ada7c6c55a9943744f9e04"
+    },
+    {
+      "file": "assets/fx/effects.png",
+      "width": 1254,
+      "height": 1254,
+      "alpha": true,
+      "bytes": 2010735,
+      "sha256": "ff6b6ddf7cb47458958488af2561f743bb72bf14d89058cab66a6dc7bbc545ff"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#080e1a">
+<title>Riftblade: Zero — НеоГрад</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23080e1a'/%3E%3Cpath d='M8 25V7l16 18V7' stroke='%235de4ef' stroke-width='3' fill='none'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div id="game" aria-label="NeoGrad — боевая RPG"></div>
+<div id="loading"><b>RIFTBLADE: ZERO</b><p id="status">Подключение к терминалу…</p></div>
+<div id="shell"></div>
+
+<script>window.addEventListener('error',function(e){var el=document.getElementById('status');if(!el){el=document.createElement('p');el.id='status';el.style.cssText='position:fixed;bottom:10px;left:20px;color:#ff879a;background:#080e1a;padding:12px;z-index:9999';document.body.appendChild(el);}el.textContent='Ошибка запуска: '+(e.message||'не удалось загрузить файл')+'. Распакуй архив целиком и запусти start.bat.';},true);</script>
+<script>if(location.protocol==='file:'){document.getElementById('status').textContent='Нужен локальный запуск. Распакуй архив целиком и запусти start.bat (Python 3) либо python start.py. Двойной щелчок по index.html блокирует ресурсы в браузере.';document.body.classList.add('file-mode');}</script>
+<script src="vendor/phaser.min.js"></script>
+<script src="js/data.js"></script>
+<script src="js/systems/Combat.js"></script>
+<script src="js/systems/Save.js"></script>
+<script src="js/systems/Story.js"></script>
+<script src="js/systems/Shell.js"></script>
+<script src="js/systems/SFX.js"></script>
+<script src="js/systems/Music.js"></script>
+<script src="js/ui/UI.js"></script>
+<script src="js/systems/WorldArt.js"></script>
+<script src="js/systems/Art.js"></script>
+<script src="js/textures.js"></script>
+<script src="js/entities/Player.js"></script>
+<script src="js/entities/Enemy.js"></script>
+<script src="js/entities/Laser.js"></script>
+<script src="js/entities/Missile.js"></script>
+<script src="js/scenes/BootScene.js"></script>
+<script src="js/scenes/MenuScene.js"></script>
+<script src="js/scenes/HubScene.js"></script>
+<script src="js/scenes/LevelScene.js"></script>
+<script src="js/scenes/AssetsScene.js"></script>
+<script src="js/scenes/BattleScene.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

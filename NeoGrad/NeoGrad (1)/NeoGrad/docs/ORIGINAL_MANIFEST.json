@@ -1,0 +1,18 @@
+{
+  "apply.bat": "2200d262fcf760259c676b98a5533fe451b5f6c35d18594b5401a0c6f1a908f3",
+  "index.html": "ee0d3888d086b4c1e2eed84c9d8cbc13196aca7bb14566a47b3c45458f4f8e70",
+  "js/data.js": "486df9dffb31d4b96baabfebe415ced88df0f3c01ebd28f27bf136bc3589b9f9",
+  "js/entities/Enemy.js": "f07187729a09e3d01437c72b45835a8d39b011962fac638ef42045810bfa9bde",
+  "js/entities/Laser.js": "47afbad5483d6fc3522c4fa9233a1509456075f4933c4503f5619c3eabf8b331",
+  "js/entities/Missile.js": "197a50edf99f8efccc933705953eb234aee33c67c659ef37b512cca0f2fb2292",
+  "js/entities/Player.js": "0c62d071927b8f996b2523d98ec313d58795106cd3525079045a872523f03c79",
+  "js/main.js": "8925f0b83a65cbfacab26bf754bff4eb24cd5065ce6ac90265b1702296d2fff0",
+  "js/scenes/BattleScene.js": "1c49949e609058d3523df83c61ad4feffeff66a65cbdf043ff5c9d90fb00c79b",
+  "js/scenes/BootScene.js": "4c41b6d47fbeaeae439b30e62309557b79d93a2e3e82dcf66dd3ab5c2a9c18bf",
+  "js/scenes/HubScene.js": "1e07e111bf0520fd26d737293494d170c8ad74731f991a26dde7b1dffe386536",
+  "js/systems/Music.js": "71309a5202a429e41d85c9a26dfb21fe7b985649ad13bb8c6c1854f91fed25d1",
+  "js/systems/SFX.js": "d329a3fd75c6744311eaada809f0ed9dd28226466c3b20665859b672971144f7",
+  "js/textures.js": "e207f4c8ce19d1e5a72385b28fd6efc850d5f486d7365e54bd2b4f34684df5fe",
+  "patch.txt": "334e02f1161c6a128ceeb1ad6f6bf5dc2a4b6dcd7aad4069c90f79e6f71cab52",
+  "start.bat": "8e3d16f1e52eafe5e3b56ea1c0b64ad4fd1249223eb964c08cd795451f7fa2d6"
+}

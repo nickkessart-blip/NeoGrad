@@ -1,0 +1,101 @@
+[
+  {
+    "key": "geralt",
+    "prompt": "Use case: stylized-concept. Asset type: production transparent 2D game sprite atlas, exactly 2 columns and 2 rows of four equally sized square cells. Image 1 is identity and costume reference only, do not copy its existing clipping. Image 2 is rendering/style reference. Make a NEW consistent painterly cyberpunk character animation keypose sheet for Riftblade: Zero. All 4 cells depict the exact same full body, same face, same clothes and weapon geometry and same apparent body height. Face RIGHT in every cell in side view, not camera view. Row1 col1: calm ready stance. Row1 col2: walking stride with opposite leg leading. Row2 col1: rightward attack CONTACT with weapon extending forward, torso leans but feet still at the same baseline. Row2 col2: defensive brace stance. Restrained dark ink contours and clean painted material planes, matte cloth, brushed metal, sparse emissive accents, easy to read at 220 px tall. Entire figure AND ENTIRE weapon fully inside its own cell with at least 12 percent transparent margin on every side. Keep the body centered in each cell and the lowest boot at 88 percent cell height. No shared overlapping effects, NO motion trails, no ground shadows, no labels, no text, no grid lines, no backgrounds, genuine alpha transparency. Prioritize identical model construction and full uncut silhouette over fine surface detail.\nSubject: White-haired mature cybernetic swordsman, dark charcoal long coat with muted burgundy lining, pale face, silver armor plates, single compact cyan luminous straight sword, boots, shoulder-length swept white hair. Keep the canonical silhouette from image1.",
+    "sourceFile": "assets/source/3.0/geralt.png",
+    "tool": "built-in image_gen",
+    "date": "2026-10-29",
+    "references": [
+      "assets/sprites/geralt.png",
+      "docs/art/reference_A.png"
+    ]
+  },
+  {
+    "key": "guts",
+    "prompt": "Use case: stylized-concept. Asset type: production transparent 2D game sprite atlas, exactly 2 columns and 2 rows of four equally sized square cells. Image 1 is identity and costume reference only, do not copy its existing clipping. Image 2 is rendering/style reference. Make a NEW consistent painterly cyberpunk character animation keypose sheet for Riftblade: Zero. All 4 cells depict the exact same full body, same face, same clothes and weapon geometry and same apparent body height. Face RIGHT in every cell in side view, not camera view. Row1 col1: calm ready stance. Row1 col2: walking stride with opposite leg leading. Row2 col1: rightward attack CONTACT with weapon extending forward, torso leans but feet still at the same baseline. Row2 col2: defensive brace stance. Restrained dark ink contours and clean painted material planes, matte cloth, brushed metal, sparse emissive accents, easy to read at 220 px tall. Entire figure AND ENTIRE weapon fully inside its own cell with at least 12 percent transparent margin on every side. Keep the body centered in each cell and the lowest boot at 88 percent cell height. No shared overlapping effects, NO motion trails, no ground shadows, no labels, no text, no grid lines, no backgrounds, genuine alpha transparency. Prioritize identical model construction and full uncut silhouette over fine surface detail.\nSubject: Broad muscular black-haired male mercenary, black angular armor, burgundy cape, mechanical left forearm, very broad dark steel slab sword. Same sword length/width across four poses. The giant sword must fit diagonally inside every cell, no clipping. Red light is tiny, no flame or red mist.",
+    "sourceFile": "assets/source/3.0/guts.png",
+    "tool": "built-in image_gen",
+    "date": "2026-10-29",
+    "references": [
+      "assets/sprites/guts.png",
+      "docs/art/reference_A.png"
+    ]
+  },
+  {
+    "key": "ezio",
+    "prompt": "Use case: stylized-concept. Asset type: production transparent 2D game sprite atlas, exactly 2 columns and 2 rows of four equally sized square cells. Image 1 is identity and costume reference only, do not copy its existing clipping. Image 2 is rendering/style reference. Make a NEW consistent painterly cyberpunk character animation keypose sheet for Riftblade: Zero. All 4 cells depict the exact same full body, same face, same clothes and weapon geometry and same apparent body height. Face RIGHT in every cell in side view, not camera view. Row1 col1: calm ready stance. Row1 col2: walking stride with opposite leg leading. Row2 col1: rightward attack CONTACT with weapon extending forward, torso leans but feet still at the same baseline. Row2 col2: defensive brace stance. Restrained dark ink contours and clean painted material planes, matte cloth, brushed metal, sparse emissive accents, easy to read at 220 px tall. Entire figure AND ENTIRE weapon fully inside its own cell with at least 12 percent transparent margin on every side. Keep the body centered in each cell and the lowest boot at 88 percent cell height. No shared overlapping effects, NO motion trails, no ground shadows, no labels, no text, no grid lines, no backgrounds, genuine alpha transparency. Prioritize identical model construction and full uncut silhouette over fine surface detail.\nSubject: Slim agile hooded male cybernetic assassin, off-white hood and split coat, deep red sash and coat lining, dark slim armor, compact forearm hidden blade and small dagger. No glowing swirls. Same pointed hood, same sash and blade construction in all poses.",
+    "sourceFile": "assets/source/3.0/ezio.png",
+    "tool": "built-in image_gen",
+    "date": "2026-10-29",
+    "references": [
+      "assets/sprites/ezio.png",
+      "docs/art/reference_A.png"
+    ]
+  },
+  {
+    "key": "gangster",
+    "prompt": "Use case: stylized-concept. Asset: production transparent 2D animation sprite sheet, exactly four complete cutout figures in a 2 by 2 arrangement, no lines or labels. Input1 identity reference, input2 rendering standard. Same character construction, armor, materials and scale in ALL FOUR poses. Side view facing RIGHT throughout. Top-left idle, top-right walking, bottom-left attack contact toward the RIGHT, bottom-right braced guard/charge. Dark ink edges, controlled painted metal and matte cloth, clear broad value planes, restrained cyan rim and small warm-red hostile accents. Genuine transparent alpha background. Keep each ENTIRE body and weapon within its own quadrant with large clear transparent margins. No luminous slash trails, no ground effects, no background, no shadows, no text, no interface. Whole boots always included, equal height and ground baseline in each row.\nSubject: Masked cyberpunk street thug from input1. Broad burgundy patched coat, charcoal trousers and boots, rough steel forearm, opaque dark helmet with small red slit, SHORT compact red-tipped electro baton. Baton fully fits inside frame; compact practical silhouette.",
+    "sourceFile": "assets/source/3.0/gangster.png",
+    "tool": "built-in image_gen",
+    "date": "2026-10-29",
+    "references": [
+      "assets/sprites/gangster.png",
+      "assets/source/3.0/geralt.png"
+    ]
+  },
+  {
+    "key": "guard",
+    "prompt": "Use case: stylized-concept. Asset: production transparent 2D animation sprite sheet, exactly four complete cutout figures in a 2 by 2 arrangement, no lines or labels. Input1 identity reference, input2 rendering standard. Same character construction, armor, materials and scale in ALL FOUR poses. Side view facing RIGHT throughout. Top-left idle, top-right walking, bottom-left attack contact toward the RIGHT, bottom-right braced guard/charge. Dark ink edges, controlled painted metal and matte cloth, clear broad value planes, restrained cyan rim and small warm-red hostile accents. Genuine transparent alpha background. Keep each ENTIRE body and weapon within its own quadrant with large clear transparent margins. No luminous slash trails, no ground effects, no background, no shadows, no text, no interface. Whole boots always included, equal height and ground baseline in each row.\nSubject: Corporate security rifleman from input1, blue-gray metal plate armor, angular helmet with a cyan visor, a compact short-barrel red emitter rifle with stock. Same rifle in every pose. Idle/walking weapon low, attack pose aiming rifle to right, charge pose steady aiming. More upright and narrower than street thug.",
+    "sourceFile": "assets/source/3.0/guard.png",
+    "tool": "built-in image_gen",
+    "date": "2026-10-29",
+    "references": [
+      "assets/sprites/guard.png",
+      "assets/source/3.0/geralt.png"
+    ]
+  },
+  {
+    "key": "boss",
+    "prompt": "Use case: stylized-concept. Asset: production transparent 2D animation sprite sheet, exactly four complete cutout figures in a 2 by 2 arrangement, no lines or labels. Input1 identity reference, input2 rendering standard. Same character construction, armor, materials and scale in ALL FOUR poses. Side view facing RIGHT throughout. Top-left idle, top-right walking, bottom-left attack contact toward the RIGHT, bottom-right braced guard/charge. Dark ink edges, controlled painted metal and matte cloth, clear broad value planes, restrained cyan rim and small warm-red hostile accents. Genuine transparent alpha background. Keep each ENTIRE body and weapon within its own quadrant with large clear transparent margins. No luminous slash trails, no ground effects, no background, no shadows, no text, no interface. Whole boots always included, equal height and ground baseline in each row.\nSubject: Heavy industrial biped mech from input1. Massive dark gray torso with faded warm-red armor plates, narrow red sensor slit, two fixed square shoulder rocket pods, huge armored fists, wide planted feet. Same panels and pod size in all four poses. Idle front-side view facing right, walking one foot leading, attack a forward fist punch, brace both fists to chest. No smoke, no explosions, no fired missiles, no ground.",
+    "sourceFile": "assets/source/3.0/boss.png",
+    "tool": "built-in image_gen",
+    "date": "2026-10-29",
+    "references": [
+      "assets/sprites/boss.png",
+      "assets/source/3.0/geralt.png"
+    ]
+  },
+  {
+    "key": "dog",
+    "prompt": "Use case: stylized-concept. Game production art for Riftblade: Zero. Image1 is the art/material rendering standard, image2 is the city context. Dark confident ink edges, restrained painted material planes, cold brushed metal, matte surfaces, red hostile optics; minimal fine visual noise, NO bright mist, coherent readable silhouette. Asset: transparent sprite sheet, exactly four isolated complete mechanical dog cutouts in 2 columns x 2 rows, facing RIGHT. Exact same low quadruped robot construction in every pose: black steel narrow canine torso, jointed four legs, orange-red small sensor eyes, armored muzzle, short angular tail, faded burgundy armor saddle. Top-left calm standing, top-right opposite walking stride, bottom-left low forward pounce contact, bottom-right crouched anticipation. Same overall scale throughout. Keep full paws, muzzle and tail in each quadrant, huge transparent margins, no shared shapes between quadrants. All four are separate fully visible alpha islands. No ground, shadows, effects, labels or background.",
+    "sourceFile": "assets/source/3.0/dog.png",
+    "tool": "built-in image_gen",
+    "date": "2026-10-29",
+    "references": [
+      "assets/source/3.0/geralt.png",
+      "docs/art/reference_A.png"
+    ]
+  },
+  {
+    "key": "drone",
+    "prompt": "Use case: stylized-concept. Game production art for Riftblade: Zero. Image1 is the art/material rendering standard, image2 is the city context. Dark confident ink edges, restrained painted material planes, cold brushed metal, matte surfaces, red hostile optics; minimal fine visual noise, NO bright mist, coherent readable silhouette. Asset: transparent sprite sheet, exactly four isolated complete hovering security drone cutouts in 2 columns x 2 rows, side view facing RIGHT. Same compact angular flying machine in all cells: gray central sensor pod, small red lens facing right, two short ducted rotors, dark burgundy metal side plates, a small bomb cradle under body, no human parts. Top-left idle hover, top-right rotors angled during forward drift, bottom-left bomb-release mechanism open with bomb STILL ATTACHED, bottom-right emitter charging with mechanical panels open but no light cloud. Identical dimensions and construction, fully inside own quadrant with large transparent margins. No detached objects, no trails, no ground shadows, no letters or background.",
+    "sourceFile": "assets/source/3.0/drone.png",
+    "tool": "built-in image_gen",
+    "date": "2026-10-29",
+    "references": [
+      "assets/source/3.0/geralt.png",
+      "docs/art/reference_A.png"
+    ]
+  },
+  {
+    "key": "menu",
+    "prompt": "Use case: stylized-concept. Asset: dedicated high resolution 16:9 main-menu illustration for the actual cyberpunk game Riftblade: Zero. Image1 character/costume identity and paint style; image2 city setting. A rain-soaked narrow Neograd street in year 2184, charcoal industrial facades, a few cold cyan fixtures and warm amber windows, distant burgundy corporate tower. In the RIGHT 45 percent stands the white-haired cybernetic swordsman in charcoal coat and muted burgundy lining, full upper body and a cyan blade held low, face stern in profile facing right toward the city. Foreground tactile cloth/metal with confident painted outlines, careful sparse details, dramatic quiet noir atmosphere. LEFT HALF almost empty, deep navy shadow and soft rain, uninterrupted negative space reserved for native menu typography, no large objects or bright windows there. Slight amber sidelight on pale face and shoulder, no pink oversaturated halos, no explosive light effects. No UI, no text, no logo, no watermarks, no decorative borders. Make this a cinematic ORIGINAL illustration, not a sprite grid or game screenshot.",
+    "sourceFile": "assets/source/3.0/menu.png",
+    "tool": "built-in image_gen",
+    "date": "2026-10-29",
+    "references": [
+      "assets/source/3.0/geralt.png",
+      "docs/art/reference_A.png"
+    ]
+  }
+]
